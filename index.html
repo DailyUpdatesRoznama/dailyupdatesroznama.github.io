@@ -3,10 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DailyUpdates Roznama</title>
+<title>DailyUpdates Roznama | پاکستان، کرکٹ، نوکریاں</title>
+<meta name="description" content="DailyUpdates Roznama: Pakistan ki khabrein, cricket, nokriyan aur mausam, rozana taza updates.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Noto Nastaliq Urdu',serif;background:#f4f4f0;color:#1a1a1a;line-height:2}
+.topbar{background:#0b5d3b;color:#fff;text-align:center;font-size:14px;padding:4px}
+header{background:#fff;text-align:center;padding:24px 12px 10px;border-bottom:4px double #0b5d3b}
+header h1{font-size:42px;color:#0b5d3b;line-height:1.6}
+header p{color:#666;font-size:15px}
+nav{background:#0b5d3b;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:6px;position:sticky;top:0;z-index:9}
+nav a{color:#fff;text-decoration:none;padding:2px 14px;font-size:17px;border-radius:20px}
+nav a:hover{background:#128a57}
+.ticker{background:#c0392b;color:#fff;padding:4px 12px;font-size:15px;overflow:hidden;white-space:nowrap}
+main{max-width:1000px;margin:auto;padding:16px 12px}
+.hero{background:linear-gradient(135deg,#0b5d3b,#128a57);color:#fff;border-radius:14px;padding:34px 22px;text-align:center;margin-bottom:22px}
+.hero h2{font-size:30px;line-height:1.9}
+.hero p{opacity:.9}
+h2.sec{font-size:26px;color:#0b5d3b;border-bottom:3px solid #0b5d3b;margin:26px 0 14px;padding-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+.card .tag{display:inline-block;background:#e8f5ee;color:#0b5d3b;font-size:13px;padding:0 12px;border-radius:14px}
+.card h3{font-size:20px;line-height:1.9;margin:6px 0}
+.card p{color:#555;font-size:15px}
+.card time{color:#999;font-size:13px}
+.weather{background:linear-gradient(135deg,#1565c0,#42a5f5);color:#fff;border-radius:14px;padding:22px;text-align:center}
+.weather .temp{font-size:52px;line-height:1.4}
+footer{background:#123528;color:#cfe8da;text-align:center;padding:26px 12px;margin-top:34px;font-size:15px}
+footer b{color:#fff;font-size:20px}
+</style>
 </head>
-<body style="font-family:sans-serif;text-align:center;padding:40px">
-<h1>DailyUpdates Roznama</h1>
-<p>Website zinda ho gayi hai. Jald aa raha hai.</p>
+<body>
+<div class="topbar">روزانہ تازہ خبریں، سب سے پہلے آپ تک</div>
+<header>
+<h1>ڈیلی اپڈیٹس روزنامہ</h1>
+<p>DailyUpdates Roznama</p>
+</header>
+<nav>
+<a href="#pakistan">پاکستان</a>
+<a href="#cricket">کرکٹ</a>
+<a href="#jobs">نوکریاں</a>
+<a href="#weather">موسم</a>
+</nav>
+<div class="ticker">تازہ ترین: یہاں دن بھر کی بڑی خبریں چلتی رہیں گی</div>
+<main>
+<section class="hero">
+<h2>آج کی سب سے بڑی خبر یہاں آئے گی</h2>
+<p>مکمل تفصیل کے ساتھ، آسان اردو میں</p>
+</section>
+
+<h2 class="sec" id="pakistan">پاکستان</h2>
+<div class="grid">
+<article class="card"><span class="tag">پاکستان</span><h3>ملک بھر کی اہم خبر کا عنوان یہاں ہوگا</h3><p>خبر کی مختصر تفصیل یہاں لکھی جائے گی تاکہ پڑھنے والے کو فوراً بات سمجھ آ جائے۔</p><time>آج</time></article>
+<article class="card"><span class="tag">پاکستان</span><h3>دوسری اہم خبر کا عنوان یہاں ہوگا</h3><p>خبر کی مختصر تفصیل یہاں لکھی جائے گی تاکہ پڑھنے والے کو فوراً بات سمجھ آ جائے۔</p><time>آج</time></article>
+<article class="card"><span class="tag">پاکستان</span><h3>تیسری اہم خبر کا عنوان یہاں ہوگا</h3><p>خبر کی مختصر تفصیل یہاں لکھی جائے گی تاکہ پڑھنے والے کو فوراً بات سمجھ آ جائے۔</p><time>آج</time></article>
+</div>
+
+<h2 class="sec" id="cricket">کرکٹ اور کھیل</h2>
+<div class="grid">
+<article class="card"><span class="tag">کرکٹ</span><h3>میچ کا نتیجہ اور اسکور یہاں آئے گا</h3><p>کون جیتا، کس نے کتنے رنز بنائے، پوری تفصیل یہاں ہوگی۔</p><time>آج</time></article>
+<article class="card"><span class="tag">کرکٹ</span><h3>اگلے میچ کی خبر یہاں آئے گی</h3><p>میچ کب ہے، کہاں ہے اور ٹیم میں کون کون شامل ہے۔</p><time>آج</time></article>
+<article class="card"><span class="tag">کھیل</span><h3>کھیلوں کی دیگر خبریں یہاں ہوں گی</h3><p>فٹ بال، ہاکی اور دیگر کھیلوں کی تازہ صورتحال۔</p><time>آج</time></article>
+</div>
+
+<h2 class="sec" id="jobs">نوکریاں</h2>
+<div class="grid">
+<article class="card"><span class="tag">سرکاری نوکری</span><h3>نئی سرکاری نوکریوں کا اعلان یہاں ہوگا</h3><p>تعلیم کتنی چاہیے، آخری تاریخ کیا ہے اور درخواست کیسے دینی ہے۔</p><time>آج</time></article>
+<article class="card"><span class="tag">نوکریاں</span><h3>پرائیویٹ نوکریوں کی خبر یہاں آئے گی</h3><p>کمپنی کا نام، شہر اور درخواست کا طریقہ یہاں لکھا جائے گا۔</p><time>آج</time></article>
+<article class="card"><span class="tag">نتائج</span><h3>امتحانی نتائج اور رول نمبر سلپ یہاں</h3><p>بورڈ اور یونیورسٹی کے نتائج کی خبر سب سے پہلے یہاں ملے گی۔</p><time>آج</time></article>
+</div>
+
+<h2 class="sec" id="weather">موسم</h2>
+<div class="weather">
+<div>آج کا موسم</div>
+<div class="temp">☀️</div>
+<p>جلد یہاں آپ کے شہر کا اصل درجہ حرارت اور بارش کی پیش گوئی آئے گی</p>
+</div>
+</main>
+<footer>
+<b>ڈیلی اپڈیٹس روزنامہ</b>
+<p>پاکستان، کرکٹ، نوکریاں اور موسم</p>
+<p>dailyupdatesroznama.github.io</p>
+</footer>
 </body>
 </html>
