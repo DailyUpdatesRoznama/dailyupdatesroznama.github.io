@@ -104,5 +104,20 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'
 })
 .catch(function(){document.getElementById('cities').textContent='موسم اس وقت نہیں آ سکا';});
 </script>
-</body>
+</body><style>
+.ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
+.ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
+@keyframes chaltiPatti{from{transform:translateX(0)}to{transform:translateX(50%)}}
+</style>
+<script>
+setInterval(function(){
+var t=document.querySelector('.ticker');
+if(t&&!t.querySelector('.chalti')&&t.textContent.trim()){
+var s=document.createElement('span');
+s.className='chalti';
+s.innerHTML=t.innerHTML+' &nbsp;•&nbsp; '+t.innerHTML;
+t.innerHTML='';t.appendChild(s);
+s.style.animationDuration=Math.max(25,s.scrollWidth/100)+'s';
+}},500);
+</script>
 </html>
