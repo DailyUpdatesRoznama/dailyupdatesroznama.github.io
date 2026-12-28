@@ -17,7 +17,8 @@ nav{background:#0b5d3b;display:flex;justify-content:center;gap:6px;flex-wrap:wra
 nav a{color:#fff;text-decoration:none;padding:2px 14px;font-size:17px;border-radius:20px}
 nav a:hover{background:#128a57}
 .ticker{background:#c0392b;color:#fff;padding:4px 12px;font-size:15px;overflow:hidden;white-space:nowrap}
-main{max-width:1000px;margin:auto;padding:16px 12px}
+main{.ticker{overflow:hidden;white-space:nowrap;animation:chaltiPatti 25s linear infinite}
+@keyframes chaltiPatti{from{text-indent:60%}to{text-indent:-180%}}max-width:1000px;margin:auto;padding:16px 12px}
 .hero{background:linear-gradient(135deg,#0b5d3b,#128a57);color:#fff;border-radius:14px;padding:34px 22px;text-align:center;margin-bottom:22px}
 .hero h2{font-size:30px;line-height:1.9}
 .hero p{opacity:.92}
