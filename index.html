@@ -29,13 +29,15 @@ h2.sec{font-size:26px;color:#0b5d3b;border-bottom:3px solid #0b5d3b;margin:26px 
 .card p{color:#555;font-size:15px}
 .card time{color:#999;font-size:13px}
 .weather{background:linear-gradient(135deg,#1565c0,#42a5f5);color:#fff;border-radius:14px;padding:22px;text-align:center}
-.weather .temp{font-size:44px;line-height:1.5}
+.cities{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.city{background:rgba(255,255,255,.18);border-radius:12px;padding:8px 16px;min-width:105px}
+.city b{font-size:26px;display:block;line-height:1.5}
 footer{background:#123528;color:#cfe8da;text-align:center;padding:26px 12px;margin-top:34px;font-size:15px}
 footer b{color:#fff;font-size:20px}
 </style>
 </head>
 <body>
-<div class="topbar">منگل، 29 دسمبر 2026 | روزانہ تازہ خبریں، سب سے پہلے آپ تک</div>
+<div class="topbar"><span id="today">آج کی تاریخ</span> | روزانہ تازہ خبریں، سب سے پہلے آپ تک</div>
 <header>
 <h1>ڈیلی اپڈیٹس روزنامہ</h1>
 <p>DailyUpdates Roznama</p>
@@ -76,9 +78,9 @@ footer b{color:#fff;font-size:20px}
 
 <h2 class="sec" id="weather">موسم</h2>
 <div class="weather">
-<div>آج کا موسم: سخت سردی اور دھند</div>
-<div class="temp">🌫️</div>
-<p>پنجاب اور خیبر پختونخوا کے میدانی علاقوں میں صبح اور رات شدید دھند رہے گی، موٹروے پر سفر میں احتیاط کریں۔ کراچی 24 ڈگری، لاہور 17 ڈگری، اسلام آباد 15 ڈگری، جبکہ قلات میں درجہ حرارت منفی 12 تک گر گیا۔</p>
+<div>اس وقت کا موسم، خودکار تازہ</div>
+<div class="cities" id="cities">موسم آ رہا ہے...</div>
+<p style="margin-top:10px">پنجاب اور خیبر پختونخوا میں صبح اور رات شدید دھند، موٹروے پر سفر میں احتیاط کریں۔</p>
 </div>
 </main>
 <footer>
@@ -86,5 +88,20 @@ footer b{color:#fff;font-size:20px}
 <p>پاکستان، کرکٹ، نوکریاں اور موسم</p>
 <p>dailyupdatesroznama.github.io</p>
 </footer>
+<script>
+document.getElementById('today').textContent =
+  new Date().toLocaleDateString('ur-PK',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+var cities=[['کراچی',24.86,67.00],['لاہور',31.55,74.34],['اسلام آباد',33.72,73.04],['پشاور',34.01,71.58],['کوئٹہ',30.18,66.99]];
+var lat=cities.map(function(c){return c[1]}).join(',');
+var lon=cities.map(function(c){return c[2]}).join(',');
+fetch('https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&current=temperature_2m&timezone=Asia%2FKarachi')
+.then(function(r){return r.json()})
+.then(function(data){
+  document.getElementById('cities').innerHTML=data.map(function(d,i){
+    return '<div class="city">'+cities[i][0]+'<b>'+Math.round(d.current.temperature_2m)+'°</b></div>';
+  }).join('');
+})
+.catch(function(){document.getElementById('cities').textContent='موسم اس وقت نہیں آ سکا';});
+</script>
 </body>
 </html>
