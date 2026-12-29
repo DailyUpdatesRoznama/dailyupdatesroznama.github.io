@@ -146,3 +146,10 @@ s.style.animationDuration=Math.max(25,s.scrollWidth/100)+'s';
 <style>#google_translate_element{display:none}.langbtn{background:#fff;color:#0b5d1e;border:0;border-radius:12px;padding:3px 12px;margin:3px;font-size:15px;font-weight:bold}</style>
 <script>var bar=document.getElementById('topbar');[['اردو','ur'],['سنڌي','sd'],['English','en']].forEach(function(l){var b=document.createElement('button');b.className='langbtn notranslate';b.setAttribute('translate','no');b.textContent=l[0];b.onclick=function(){if(l[1]=='ur'){document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 UTC;path=/';}else{document.cookie='googtrans=/ur/'+l[1]+';path=/';}location.reload();};bar.appendChild(b);});</script>
 <style>.goog-te-banner-frame{display:none!important}body{top:0!important}.goog-tooltip{display:none!important}</style>
+<style>
+@media(max-width:768px){
+.topbar{flex-wrap:wrap!important;height:auto!important;padding-bottom:8px!important}
+.lang-switch{flex:0 0 100%!important;display:flex!important;direction:rtl!important;justify-content:flex-start!important;gap:6px!important;margin-top:6px!important}
+body{padding-top:125px!important}
+}
+</style>
