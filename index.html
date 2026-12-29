@@ -103,7 +103,7 @@ footer b{color:#fff;font-size:20px}
 <script>
 document.getElementById('today').textContent =
   new Date().toLocaleDateString('ur-PK',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-var cities=[['کراچی',24.86,67.00],['لاہور',31.55,74.34],['اسلام آباد',33.72,73.04],['پشاور',34.01,71.58],['کوئٹہ',30.18,66.99]];
+var cities=[['کراچی',24.86,67.00],['لاہور',31.55,74.34],['اسلام آباد',33.72,73.04],['پشاور',34.01,71.58],['کوئٹہ',30.18,66.99],['26.73,67.78','\u062f\u0627\u062f\u0648']];
 var lat=cities.map(function(c){return c[1]}).join(',');
 var lon=cities.map(function(c){return c[2]}).join(',');
 fetch('https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&current=temperature_2m&timezone=Asia%2FKarachi')
