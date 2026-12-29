@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کرپٹو ریٹ | ڈیلی اپڈیٹس روزنامہ</title>
+<style>
+body{font-family:sans-serif;margin:0;background:#f4f4f4}
+header{background:#0b2a5b;color:#fff;text-align:center;padding:18px}
+header a{color:#fff;text-decoration:none}
+main{max-width:700px;margin:auto;padding:15px}
+.card{background:#fff;border-radius:10px;padding:15px;margin:12px 0}
+.name{font-size:20px;font-weight:bold}
+.price{font-size:22px;color:#0b2a5b;font-weight:bold}
+.usd{color:#555}
+.up{color:green;font-weight:bold}
+.down{color:red;font-weight:bold}
+.note{font-size:14px;color:#666;text-align:center}
+</style>
+</head>
+<body>
+<header><a href="index.html"><h1>ڈیلی اپڈیٹس روزنامہ</h1></a></header>
+<main>
+<h2>کرپٹو ریٹ، لائیو</h2>
+<p>ریٹ خود بخود تازہ ہوتے ہیں۔</p>
+<div id="list">ریٹ آ رہے ہیں...</div>
+<p class="note">یہ صرف معلومات ہے، خریدنے یا بیچنے کا مشورہ نہیں۔ کرپٹو میں نقصان کا خطرہ ہوتا ہے۔</p>
+</main>
+<script>
+async function load(){
+ const ids="bitcoin,ethereum,tether,binancecoin,solana";
+ const url="https://api.coingecko.com/api/v3/simple/price?ids="+ids+"&vs_currencies=pkr,usd&include_24hr_change=true";
+ try{
+  const r=await fetch(url); const d=await r.json();
+  const coins=[["bitcoin","Bitcoin BTC"],["ethereum","Ethereum ETH"],["tether","Tether USDT"],["binancecoin","BNB"],["solana","Solana SOL"]];
+  document.getElementById("list").innerHTML=coins.map(c=>{
+   const x=d[c[0]]; const ch=x.pkr_24h_change||0;
+   const cls=ch>=0?"up":"down"; const sign=ch>=0?"+":"";
+   return `<div class="card"><div class="name">${c[1]}</div>
+   <div class="price">${Math.round(x.pkr).toLocaleString()} روپے</div>
+   <div class="usd">$${x.usd.toLocaleString()} <span class="${cls}">${sign}${ch.toFixed(2)}%</span></div></div>`;
+  }).join("");
+ }catch(e){document.getElementById("list").innerHTML="ریٹ نہیں آ سکے، صفحہ دوبارہ کھولیں۔";}
+}
+load(); setInterval(load,60000);
+</script>
+</body>
+</html>
