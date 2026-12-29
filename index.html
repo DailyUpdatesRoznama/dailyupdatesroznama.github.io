@@ -158,6 +158,8 @@ body{padding-top:125px!important}
 .topbar{display:flex!important;flex-wrap:wrap!important;align-items:center!important}
 .topbar .lang-switch{order:99!important;flex:0 0 100%!important;width:100%!important;display:flex!important;direction:rtl!important;justify-content:center!important;gap:6px!important;margin-top:8px!important}
 .topbar .lang-switch button{flex:0 0 auto!important}
+
+  
 }
 </style>
 <style>
@@ -165,5 +167,17 @@ body{padding-top:125px!important}
 #topbar{display:flex!important;flex-wrap:wrap!important;align-items:center!important;height:auto!important}
 #topbar .lang-switch{order:99!important;flex:0 0 100%!important;width:100%!important;display:flex!important;direction:rtl!important;justify-content:center!important;gap:6px!important;margin-top:8px!important}
 #topbar .lang-switch button{flex:0 0 auto!important}
-}
 </style>
+<script>
+setTimeout(function(){
+var bar=document.getElementById('topbar');
+if(!bar)return;
+var btns=bar.querySelectorAll('button');
+if(!btns.length)return;
+var d=document.createElement('div');
+d.setAttribute('translate','no');
+d.style.cssText='flex:0 0 100%;width:100%;display:flex;direction:rtl;justify-content:center;gap:6px;margin-top:8px;order:99';
+btns.forEach(function(b){d.appendChild(b);});
+bar.appendChild(d);
+},600);
+</script>
