@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30 03:36",
+ "updated": "2026-12-30 04:35",
  "pakistan": [
+  {
+   "title": "کراچی، رواں ماہ 31 شہری نامعلوم سمت سے آئی گولیاں لگنے سے زخمی",
+   "link": "https://www.express.pk/story/2851743/karachi-31-citizens-injured-this-month-after-being-struck-by-bullets-coming-from-an-unknown-direction-2851743",
+   "desc": "پولیس شہر میں اسلحے کے غیر قانونی اور بے دریغ استعمال کو روکنے میں ناکام",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "کالا پانی (آخری قسط)",
    "link": "https://www.express.pk/story/2851739/kala-pani-aakhri-qist-2851739",
@@ -56,14 +63,15 @@
    "desc": "چین اور روس نے امریکی حملوں کی مذمت کرتے ہوئے کارروائیاں روک کر مذاکرات کا راستہ اپنانے پر زور دیا",
    "source": "Express Urdu",
    "cat": "pakistan"
-  },
-  {
-   "title": "تیز رفتار سلائیڈ پر شہری خطرناک حادثے سے بال بال بچ گیا",
-   "link": "https://www.express.pk/story/2851731/terrifying-moment-thrillseeker-2851731",
-   "desc": "برازیل کی مشہور سلائیڈ کا شمار دنیا کی بلند ترین سلائیڈز میں ہوتا ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
   }
  ],
- "cricket": []
+ "cricket": [
+  {
+   "title": "لیبارٹری ٹیسٹوں کی قیمتوں میں اضافے سے مریضوں کو مشکلات",
+   "link": "https://www.express.pk/story/2851741/rising-prices-of-laboratory-tests-cause-hardship-for-patients-2851741",
+   "desc": "چھوٹی لیبارٹریوں کی رپورٹیں مشکوک، پرائیویٹ لیبارٹریوں پر چیک اینڈ بیلنس نہیں",
+   "source": "Express Urdu",
+   "cat": "cricket"
+  }
+ ]
 }
