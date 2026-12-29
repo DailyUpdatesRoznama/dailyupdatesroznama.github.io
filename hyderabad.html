@@ -47,3 +47,11 @@ a{color:#14532d}
 </main>
 </body>
 </html>
+<div class="lang-switch" translate="no"><button onclick="setLang('ur')">اردو</button><button onclick="setLang('sd')">سنڌي</button><button onclick="setLang('en')">English</button></div>
+<div id="google_translate_element" style="display:none"></div>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'ur',includedLanguages:'ur,sd,en',autoDisplay:false},'google_translate_element');}
+function setLang(l){document.cookie='googtrans=/ur/'+l+';path=/';location.reload();}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>.goog-te-banner-frame{display:none!important}body{top:0!important}.lang-switch{position:fixed;top:8px;left:8px;z-index:9999;display:flex;gap:6px;direction:rtl}.lang-switch button{background:#14532d;color:#fff;border:1px solid #fff;border-radius:6px;padding:5px 10px;font-size:14px}main{padding-top:55px!important}</style>
