@@ -2,47 +2,97 @@
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>کرپٹو ریٹ | ڈیلی اپڈیٹس روزنامہ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کرپٹو کرنسی کے ریٹ | Daily Updates Roznama</title>
 <style>
-body{font-family:sans-serif;margin:0;background:#f4f4f4}
-header{background:#0b2a5b;color:#fff;text-align:center;padding:18px}
-header a{color:#fff;text-decoration:none}
-main{max-width:700px;margin:auto;padding:15px}
-.card{background:#fff;border-radius:10px;padding:15px;margin:12px 0}
-.name{font-size:20px;font-weight:bold}
-.price{font-size:22px;color:#0b2a5b;font-weight:bold}
-.usd{color:#555}
-.up{color:green;font-weight:bold}
-.down{color:red;font-weight:bold}
-.note{font-size:14px;color:#666;text-align:center}
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#222}
+header{background:#1a237e;color:#fff;text-align:center;padding:20px 10px}
+header h1{margin:0;font-size:28px}
+nav{background:#121858;text-align:center;padding:10px}
+nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
+main{max-width:800px;margin:0 auto;padding:10px}
+h2{background:#1a237e;color:#fff;padding:10px 14px;margin:18px 0 10px 0;border-radius:8px;font-size:22px}
+.card{background:#fff;border-radius:8px;padding:14px;margin:10px 0;box-shadow:0 1px 4px rgba(0,0,0,0.15)}
+.row{display:flex;justify-content:space-between;margin:8px 0;padding-bottom:8px;border-bottom:1px solid #eee;font-size:17px;line-height:1.9}
+.up{color:green}
+.down{color:red}
+.date{color:#666;font-size:14px}
+footer{background:#1a237e;color:#fff;text-align:center;padding:14px;margin-top:20px;font-size:14px}
 </style>
 </head>
 <body>
-<header><a href="index.html"><h1>ڈیلی اپڈیٹس روزنامہ</h1></a></header>
+<header><h1>Daily Updates Roznama</h1></header>
+<nav>
+<a href="index.html">ہوم</a>
+<a href="dadu.html">دادو</a>
+<a href="hyderabad.html">حیدرآباد</a>
+<a href="karachi.html">کراچی</a>
+<a href="islamabad.html">اسلام آباد</a>
+<a href="crypto.html">کرپٹو</a>
+<a href="rates.html">سونا اور دوسری دھات کے ریٹ</a>
+</nav>
 <main>
-<h2>کرپٹو ریٹ، لائیو</h2>
-<p>ریٹ خود بخود تازہ ہوتے ہیں۔</p>
-<div id="list">ریٹ آ رہے ہیں...</div>
-<p class="note">یہ صرف معلومات ہے، خریدنے یا بیچنے کا مشورہ نہیں۔ کرپٹو میں نقصان کا خطرہ ہوتا ہے۔</p>
+<h2>کرپٹو کرنسی کے ریٹ</h2>
+<p class="date">Daily Updates Roznama - <span id="today"></span></p>
+<article class="card" id="coinList">
+<p>ریٹ لوڈ ہو رہے ہیں...</p>
+</article>
 </main>
+<footer>Daily Updates Roznama © 2026</footer>
+
 <script>
-async function load(){
- const ids="bitcoin,ethereum,tether,binancecoin,solana";
- const url="https://api.coingecko.com/api/v3/simple/price?ids="+ids+"&vs_currencies=pkr,usd&include_24hr_change=true";
- try{
-  const r=await fetch(url); const d=await r.json();
-  const coins=[["bitcoin","Bitcoin BTC"],["ethereum","Ethereum ETH"],["tether","Tether USDT"],["binancecoin","BNB"],["solana","Solana SOL"]];
-  document.getElementById("list").innerHTML=coins.map(c=>{
-   const x=d[c[0]]; const ch=x.pkr_24h_change||0;
-   const cls=ch>=0?"up":"down"; const sign=ch>=0?"+":"";
-   return `<div class="card"><div class="name">${c[1]}</div>
-   <div class="price">${Math.round(x.pkr).toLocaleString()} روپے</div>
-   <div class="usd">$${x.usd.toLocaleString()} <span class="${cls}">${sign}${ch.toFixed(2)}%</span></div></div>`;
-  }).join("");
- }catch(e){document.getElementById("list").innerHTML="ریٹ نہیں آ سکے، صفحہ دوبارہ کھولیں۔";}
+var coins = [
+ {id:"bitcoin", name:"₿ Bitcoin (BTC)"},
+ {id:"ethereum", name:"Ξ Ethereum (ETH)"},
+ {id:"tether", name:"₮ Tether (USDT)"},
+ {id:"binancecoin", name:"◆ BNB"},
+ {id:"solana", name:"◎ Solana (SOL)"},
+ {id:"ripple", name:"✕ XRP"},
+ {id:"dogecoin", name:"Ð Dogecoin (DOGE)"},
+ {id:"cardano", name:"₳ Cardano (ADA)"},
+ {id:"tron", name:"⬢ Tron (TRX)"},
+ {id:"chainlink", name:"⬢ Chainlink (LINK)"},
+ {id:"avalanche-2", name:"🔺 Avalanche (AVAX)"},
+ {id:"polkadot", name:"● Polkadot (DOT)"},
+ {id:"litecoin", name:"Ł Litecoin (LTC)"},
+ {id:"shiba-inu", name:"🐕 Shiba Inu (SHIB)"},
+ {id:"near", name:"Ⓝ NEAR Protocol"},
+ {id:"uniswap", name:"🦄 Uniswap (UNI)"},
+ {id:"aptos", name:"🅰 Aptos (APT)"},
+ {id:"internet-computer", name:"∞ Internet Computer (ICP)"},
+ {id:"pepe", name:"🐸 Pepe (PEPE)"},
+ {id:"stellar", name:"✦ Stellar (XLM)"}
+];
+
+async function loadCoins(){
+  document.getElementById('today').textContent =
+    new Date().toLocaleDateString('ur-PK');
+  var ids = coins.map(function(c){return c.id;}).join(',');
+  try{
+    var r = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=' +
+      ids + '&vs_currencies=usd,pkr&include_24hr_change=true');
+    var d = await r.json();
+    var html = "";
+    coins.forEach(function(c){
+      if(!d[c.id]) return;
+      var change = d[c.id].usd_24h_change || 0;
+      var cls = change >= 0 ? "up" : "down";
+      var arrow = change >= 0 ? "▲" : "▼";
+      html += '<div class="row"><span>' + c.name + '</span><b>$' +
+        d[c.id].usd.toLocaleString('en-US',{maximumFractionDigits:6}) +
+        ' <span class="' + cls + '">' + arrow + ' ' +
+        Math.abs(change).toFixed(2) + '%</span><br>' +
+        Math.round(d[c.id].pkr).toLocaleString('en-PK') +
+        ' روپے</b></div>';
+    });
+    document.getElementById('coinList').innerHTML = html;
+  }catch(e){
+    document.getElementById('coinList').innerHTML =
+      '<p>ریٹ لوڈ نہیں ہوئے، تھوڑی دیر بعد صفحہ دوبارہ کھولیں۔</p>';
+  }
 }
-load(); setInterval(load,60000);
+loadCoins();
+setInterval(loadCoins, 60000);
 </script>
 </body>
 </html>
