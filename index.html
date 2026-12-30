@@ -156,6 +156,39 @@ if(fuelLink2 && !document.querySelector('a[href="rashan.html"]')){
   fuelLink2.after(rashanLink);
 }
 </script>
+<script>
+async function loadTicker2(){
+  var feeds = [
+    'https://www.dawnnews.tv/feeds/latest',
+    'https://www.express.pk/feed/'
+  ];
+  var headlines = [];
+  for(var i=0;i<feeds.length;i++){
+    try{
+      var r = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' +
+        encodeURIComponent(feeds[i]));
+      var d = await r.json();
+      if(d.items){
+        d.items.slice(0,8).forEach(function(item){
+          headlines.push(item.title);
+        });
+      }
+    }catch(e){}
+  }
+  if(headlines.length === 0) return;
+  var text = headlines.join('  🔴  ');
+  var all = document.querySelectorAll('div, span, p, marquee');
+  all.forEach(function(el){
+    if(el.children.length === 0 &&
+       el.textContent.indexOf('قیمتیں برقرار') !== -1){
+      el.innerHTML = '<marquee direction="right" scrollamount="6">' +
+        text + '</marquee>';
+    }
+  });
+}
+loadTicker2();
+setInterval(loadTicker2, 300000);
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
