@@ -207,3 +207,26 @@ fetch('news.json?v=' + Date.now())
 })
 .catch(function(e){ console.log(e); });
 </script>
+<script>
+fetch('news.json?v=' + Date.now())
+.then(function(r){ return r.json(); })
+.then(function(data){
+  var items = [];
+  Object.keys(data).forEach(function(k){
+    if(Array.isArray(data[k])) items = items.concat(data[k]);
+  });
+  if(!items.length) return;
+  var box = document.createElement('div');
+  box.innerHTML = '<h2 class="sec">تازہ خبریں</h2>' +
+    '<p style="padding:0 12px">آخری اپڈیٹ: ' + (data.updated || '') + '</p>' +
+    items.map(function(n){
+      return '<article class="card"><h3>' + (n.title || '') + '</h3>' +
+        '<p>' + (n.desc || '') + '</p>' +
+        '<p>' + (n.source || '') + '</p>' +
+        '<a href="' + (n.link || '#') + '" target="_blank">مزید پڑھیں</a></article>';
+    }).join('');
+  var main = document.querySelector('main');
+  main.insertBefore(box, main.firstChild);
+})
+.catch(function(e){ console.log(e); });
+</script>
