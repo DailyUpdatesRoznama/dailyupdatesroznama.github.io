@@ -2,31 +2,105 @@
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>آج کے ریٹ | ڈیلی اپڈیٹس روزنامہ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دھاتوں کے ریٹ | Daily Updates Roznama</title>
 <style>
-body{font-family:sans-serif;margin:0;background:#f4f4f4}
-header{background:#0b2a5b;color:#fff;text-align:center;padding:18px}
-header a{color:#fff;text-decoration:none}
-main{max-width:700px;margin:auto;padding:15px}
-.card{background:#fff;border-radius:10px;padding:15px;margin:12px 0;display:flex;justify-content:space-between;font-size:19px}
-.price{font-weight:bold;color:#0b2a5b}
-.date{text-align:center;color:#555}
-.note{font-size:14px;color:#666;text-align:center}
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#222}
+header{background:#b8860b;color:#fff;text-align:center;padding:20px 10px}
+header h1{margin:0;font-size:28px}
+nav{background:#8a6508;text-align:center;padding:10px}
+nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
+main{max-width:800px;margin:0 auto;padding:10px}
+h2{background:#b8860b;color:#fff;padding:10px 14px;margin:18px 0 10px 0;border-radius:8px;font-size:22px}
+.card{background:#fff;border-radius:8px;padding:14px;margin:10px 0;box-shadow:0 1px 4px rgba(0,0,0,0.15)}
+.row{display:flex;justify-content:space-between;margin:8px 0;padding-bottom:8px;border-bottom:1px solid #eee;font-size:17px;line-height:1.9}
+.date{color:#666;font-size:14px}
+footer{background:#b8860b;color:#fff;text-align:center;padding:14px;margin-top:20px;font-size:14px}
 </style>
 </head>
 <body>
-<header><a href="index.html"><h1>ڈیلی اپڈیٹس روزنامہ</h1></a></header>
+<header><h1>Daily Updates Roznama</h1></header>
+<nav>
+<a href="index.html">ہوم</a>
+<a href="dadu.html">دادو</a>
+<a href="hyderabad.html">حیدرآباد</a>
+<a href="karachi.html">کراچی</a>
+<a href="islamabad.html">اسلام آباد</a>
+<a href="crypto.html">کرپٹو</a>
+<a href="rates.html">ریٹ لسٹ</a>
+</nav>
 <main>
-<h2>آج کے ریٹ</h2>
-<p class="date">29 دسمبر 2026</p>
-<div class="card"><span>🥇 سونا 24 قیراط فی تولہ</span><span class="price">384,436 روپے</span></div>
-<div class="card"><span>🥈 چاندی فی تولہ</span><span class="price">4,755 روپے</span></div>
-<div class="card"><span>💵 ڈالر اوپن مارکیٹ</span><span class="price">277 روپے</span></div>
-<div class="card"><span>⛽ پیٹرول فی لیٹر</span><span class="price">305 روپے</span></div>
-<div class="card"><span>⛽ ڈیزل فی لیٹر</span><span class="price">314 روپے</span></div>
-<div class="card"><span>🌾 آٹا فی کلو سرکاری نرخ</span><span class="price">145 روپے</span></div>
-<p class="note">ریٹ روزانہ تازہ کیے جاتے ہیں۔ خریداری سے پہلے بازار سے تصدیق کر لیں۔</p>
+<h2>سونا چاندی اور دھاتوں کے ریٹ</h2>
+<p class="date">Daily Updates Roznama - <span id="today"></span> | ریٹ خود بخود اپڈیٹ ہوتے ہیں</p>
+<article class="card" id="metalList">
+<p>ریٹ لوڈ ہو رہے ہیں...</p>
+</article>
 </main>
+<footer>Daily Updates Roznama © 2026</footer>
+
+<script>
+var metals = [
+ {name:"🥇 سونا (فی تولہ)", symbol:"XAU", unit:"tola", fallback:384436},
+ {name:"🥇 سونا 22 قیراط (فی تولہ)", symbol:"XAU", unit:"tola22", fallback:352400},
+ {name:"🥇 سونا 21 قیراط (فی تولہ)", symbol:"XAU", unit:"tola21", fallback:336382},
+ {name:"🥇 سونا 18 قیراط (فی تولہ)", symbol:"XAU", unit:"tola18", fallback:288327},
+ {name:"🥈 چاندی (فی تولہ)", symbol:"XAG", unit:"tola", fallback:4755},
+ {name:"⚪ پلاٹینم (فی اونس)", symbol:"XPT", unit:"oz", fallback:384105},
+ {name:"⚫ پیلیڈیم (فی اونس)", symbol:"XPD", unit:"oz", fallback:244224},
+ {name:"🔴 روڈیم (فی اونس)", symbol:"", unit:"oz", fallback:1925000},
+ {name:"🟣 اریڈیم (فی اونس)", symbol:"", unit:"oz", fallback:1155000},
+ {name:"🔵 روتھینیم (فی اونس)", symbol:"", unit:"oz", fallback:137500},
+ {name:"🟠 تانبا (فی کلو)", symbol:"", unit:"kg", fallback:5500},
+ {name:"⚪ ایلومینیم (فی کلو)", symbol:"", unit:"kg", fallback:950},
+ {name:"🔘 زنک / جست (فی کلو)", symbol:"", unit:"kg", fallback:1150},
+ {name:"⚫ سیسہ (فی کلو)", symbol:"", unit:"kg", fallback:850},
+ {name:"🟢 نکل (فی کلو)", symbol:"", unit:"kg", fallback:5500},
+ {name:"⚪ ٹن / رانگا (فی کلو)", symbol:"", unit:"kg", fallback:14500},
+ {name:"🔩 لوہا / اسٹیل (فی کلو)", symbol:"", unit:"kg", fallback:280},
+ {name:"🔵 کوبالٹ (فی کلو)", symbol:"", unit:"kg", fallback:9500},
+ {name:"🟡 لیتھیم (فی کلو)", symbol:"", unit:"kg", fallback:4200},
+ {name:"⚙️ ٹنگسٹن (فی کلو)", symbol:"", unit:"kg", fallback:12500}
+];
+
+function showRates(prices, usdRate){
+  var html = "";
+  metals.forEach(function(m){
+    var rate = m.fallback;
+    if(m.symbol && prices[m.symbol]){
+      var usdOz = prices[m.symbol];
+      if(m.unit === "tola") rate = usdOz / 31.1035 * 11.6638 * usdRate;
+      if(m.unit === "tola22") rate = usdOz / 31.1035 * 11.6638 * usdRate * 22 / 24;
+      if(m.unit === "tola21") rate = usdOz / 31.1035 * 11.6638 * usdRate * 21 / 24;
+      if(m.unit === "tola18") rate = usdOz / 31.1035 * 11.6638 * usdRate * 18 / 24;
+      if(m.unit === "oz") rate = usdOz * usdRate;
+    }
+    html += '<div class="row"><span>' + m.name + '</span><b>' +
+      Math.round(rate).toLocaleString('en-PK') + ' روپے</b></div>';
+  });
+  document.getElementById('metalList').innerHTML = html;
+}
+
+async function loadRates(){
+  document.getElementById('today').textContent =
+    new Date().toLocaleDateString('ur-PK');
+  var prices = {}, usdRate = 276;
+  try{
+    var r = await fetch('https://open.er-api.com/v6/latest/USD');
+    var d = await r.json();
+    if(d.rates && d.rates.PKR) usdRate = d.rates.PKR;
+  }catch(e){}
+  var symbols = ["XAU","XAG","XPT","XPD"];
+  for(var i=0;i<symbols.length;i++){
+    try{
+      var r2 = await fetch('https://api.gold-api.com/price/' + symbols[i]);
+      var d2 = await r2.json();
+      if(d2.price) prices[symbols[i]] = d2.price;
+    }catch(e){}
+  }
+  showRates(prices, usdRate);
+}
+loadRates();
+setInterval(loadRates, 60000);
+</script>
 </body>
 </html>
