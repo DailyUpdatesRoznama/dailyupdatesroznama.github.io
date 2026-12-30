@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کرنسی کے ریٹ | Daily Updates Roznama</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#222}
+header{background:#00695c;color:#fff;text-align:center;padding:20px 10px}
+header h1{margin:0;font-size:28px}
+nav{background:#004d40;text-align:center;padding:10px}
+nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
+main{max-width:800px;margin:0 auto;padding:10px}
+h2{background:#00695c;color:#fff;padding:10px 14px;margin:18px 0 10px 0;border-radius:8px;font-size:22px}
+.card{background:#fff;border-radius:8px;padding:14px;margin:10px 0;box-shadow:0 1px 4px rgba(0,0,0,0.15)}
+.row{display:flex;justify-content:space-between;margin:8px 0;padding-bottom:8px;border-bottom:1px solid #eee;font-size:17px;line-height:1.9}
+.date{color:#666;font-size:14px}
+footer{background:#00695c;color:#fff;text-align:center;padding:14px;margin-top:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header><h1>Daily Updates Roznama</h1></header>
+<nav>
+<a href="index.html">ہوم</a>
+<a href="dadu.html">دادو</a>
+<a href="hyderabad.html">حیدرآباد</a>
+<a href="karachi.html">کراچی</a>
+<a href="islamabad.html">اسلام آباد</a>
+<a href="crypto.html">کرپٹو</a>
+<a href="currency.html">کرنسی ریٹ</a>
+<a href="rates.html">سونا اور دوسری دھات کے ریٹ</a>
+</nav>
+<main>
+<h2>کرنسی کے ریٹ</h2>
+<p class="date">Daily Updates Roznama - <span id="today"></span> | ریٹ خود بخود اپڈیٹ ہوتے ہیں</p>
+<article class="card" id="currencyList">
+<p>ریٹ لوڈ ہو رہے ہیں...</p>
+</article>
+</main>
+<footer>Daily Updates Roznama © 2026</footer>
+
+<script>
+var currencies = [
+ {code:"USD", name:"🇺🇸 امریکی ڈالر (USD)"},
+ {code:"EUR", name:"🇪🇺 یورو (EUR)"},
+ {code:"GBP", name:"🇬🇧 برطانوی پاؤنڈ (GBP)"},
+ {code:"AED", name:"🇦🇪 اماراتی درہم (AED)"},
+ {code:"SAR", name:"🇸🇦 سعودی ریال (SAR)"},
+ {code:"QAR", name:"🇶🇦 قطری ریال (QAR)"},
+ {code:"KWD", name:"🇰🇼 کویتی دینار (KWD)"},
+ {code:"OMR", name:"🇴🇲 عمانی ریال (OMR)"},
+ {code:"BHD", name:"🇧🇭 بحرینی دینار (BHD)"},
+ {code:"CNY", name:"🇨🇳 چینی یوآن (CNY)"},
+ {code:"JPY", name:"🇯🇵 جاپانی ین (JPY)"},
+ {code:"INR", name:"🇮🇳 بھارتی روپیہ (INR)"},
+ {code:"BDT", name:"🇧🇩 بنگلہ دیشی ٹکا (BDT)"},
+ {code:"AFN", name:"🇦🇫 افغانی (AFN)"},
+ {code:"TRY", name:"🇹🇷 ترک لیرا (TRY)"},
+ {code:"AUD", name:"🇦🇺 آسٹریلوی ڈالر (AUD)"},
+ {code:"CAD", name:"🇨🇦 کینیڈین ڈالر (CAD)"},
+ {code:"CHF", name:"🇨🇭 سوئس فرانک (CHF)"},
+ {code:"SGD", name:"🇸🇬 سنگاپور ڈالر (SGD)"},
+ {code:"MYR", name:"🇲🇾 ملائیشین رنگٹ (MYR)"},
+ {code:"THB", name:"🇹🇭 تھائی بھات (THB)"},
+ {code:"IDR", name:"🇮🇩 انڈونیشین روپیہ (IDR)"},
+ {code:"KRW", name:"🇰🇷 جنوبی کوریائی وون (KRW)"},
+ {code:"RUB", name:"🇷🇺 روسی روبل (RUB)"},
+ {code:"IRR", name:"🇮🇷 ایرانی ریال (IRR)"}
+];
+
+async function loadCurrency(){
+  document.getElementById('today').textContent =
+    new Date().toLocaleDateString('ur-PK');
+  try{
+    var r = await fetch('https://open.er-api.com/v6/latest/USD');
+    var d = await r.json();
+    var pkr = d.rates.PKR;
+    var html = "";
+    currencies.forEach(function(c){
+      if(!d.rates[c.code]) return;
+      var rate = pkr / d.rates[c.code];
+      html += '<div class="row"><span>' + c.name + '</span><b>' +
+        rate.toLocaleString('en-PK',{maximumFractionDigits:2}) +
+        ' روپے</b></div>';
+    });
+    document.getElementById('currencyList').innerHTML = html;
+  }catch(e){
+    document.getElementById('currencyList').innerHTML =
+      '<p>ریٹ لوڈ نہیں ہوئے، تھوڑی دیر بعد صفحہ دوبارہ کھولیں۔</p>';
+  }
+}
+loadCurrency();
+setInterval(loadCurrency, 60000);
+</script>
+</body>
+</html>
