@@ -119,6 +119,13 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'
 })
 .catch(function(){document.getElementById('cities').textContent='موسم اس وقت نہیں آ سکا';});
 </script>
+<script>
+document.querySelectorAll('a').forEach(function(a){
+  if(a.textContent.trim() === 'سونا ڈالر ریٹ'){
+    a.textContent = 'سونا اور دوسری دھات کے ریٹ';
+  }
+});
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
