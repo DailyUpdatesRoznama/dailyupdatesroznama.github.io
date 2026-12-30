@@ -126,6 +126,16 @@ document.querySelectorAll('a').forEach(function(a){
   }
 });
 </script>
+<script>
+var cryptoLink = document.querySelector('a[href="crypto.html"]');
+if(cryptoLink && !document.querySelector('a[href="currency.html"]')){
+  var currencyLink = document.createElement('a');
+  currencyLink.href = 'currency.html';
+  currencyLink.textContent = 'کرنسی ریٹ';
+  currencyLink.style.cssText = cryptoLink.style.cssText;
+  cryptoLink.after(currencyLink);
+}
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
