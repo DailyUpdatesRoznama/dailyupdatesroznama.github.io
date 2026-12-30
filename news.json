@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-30 22:43",
+ "updated": "2026-12-30 23:49",
  "pakistan": [
+  {
+   "title": "امریکا؛ یونائیٹڈ ایئر کی پرواز میں پاور بینک پھٹنے سے آگ لگ گئی، مسافر شدید زخمی",
+   "link": "https://www.express.pk/story/2851867/us-fire-erupts-after-power-bank-blast-onboard-united-airlines-flight-leaving-passenger-with-severe-burns-2851867",
+   "desc": "مسافروں کو دوسرے طیارے میں سوار کرکے بحفاظت ٹورنٹو پہنچا دیا گیا، یونائیٹڈ ایئرلائنز",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "حیدرآباد کنگزمین کا ہیڈ کوچ تبدیل کرنے کا فیصلہ، مارٹن گپٹل مضبوط امیدوار",
+   "link": "https://www.express.pk/story/2851866/hyderabad-kingsmen-decide-to-change-head-coach-martin-guptill-a-strong-candidate-2851866",
+   "desc": "جیسن گلیسپی آئندہ سیزن میں ٹیم کی کوچنگ نہیں کریں گے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "ترکیہ نے روسی ساختہ دفاعی نظام ایس-400 ملک سے باہر منتقل کردیا",
+   "link": "https://www.express.pk/story/2851865/turkiye-confirms-departure-of-s-400-air-defense-systems-2851865",
+   "desc": "ترک وزارت دفاع نے تصدیق کرتے ہوئے بتایا کہ وزیر دفاع نے امریکی ہم منصب کو خط کے ذریعے آگاہ کردیا ہے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "سوڈان: ریت میں دفن ہزار برس قدیم گرجا گھر دریافت",
+   "link": "https://www.express.pk/story/2851864/long-lost-cathedral-2851864",
+   "desc": "دریافت ہونے والے گرجا گھر کو ’گریٹ چرچ آف جیزس‘ کا نام دیا گیا ہے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "کراچی میں غلط پارکنگ اور رانگ وے پر فوری ای چالان کا نظام متعارف",
    "link": "https://www.express.pk/story/2851862/instant-e-challan-system-introduced-for-illegal-parking-and-wrong-way-driving-in-karachi-2851862",
@@ -33,34 +61,6 @@
    "title": "پاکستانی کھلاڑیوں نے اسکاٹش جونیئر اوپن اسکواش چیمپین شپ میں 4 ٹائٹل جیت لیے",
    "link": "https://www.express.pk/story/2851858/pakistani-players-won-4-titles-at-the-scottish-junior-open-squash-championship-2851858",
    "desc": "پاکستان کے 6 کھلاڑی 5 ایونٹس کے فائنل میں پہنچے تھے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "خیبرپختونخوا میں گورنر راج کے خلاف پارٹی کارکنان کے احتجاج پر بلاول بھٹو کا نوٹس، 3 رکنی کمیٹی قائم",
-   "link": "https://www.express.pk/story/2851857/bilawal-notice-ppp-workers-protest-against-kpk-governor-rule-2851857",
-   "desc": "تین رکنی کمیٹی احتجاج کرنے والوں کی رائے سینٹرل ایگزیکٹو کمیٹی کے اگلے اجلاس میں پیش کرے، بلاول کی ہدایت",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "پیٹرولیم مصنوعات کی قیمتوں کے تعین کا اعلان",
-   "link": "https://www.express.pk/story/2851856/petrolium-prices-announce-for-31-dec-2026-2851856",
-   "desc": "پیٹرول کی قیمت برقرار، ہائی اسپیڈ ڈیزل 2 روپے سستا کرنے کا نوٹی فکیشن جاریذ",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "سندھ کے بلدیاتی نظام کو مزید بااختیار بنانے بلاول بھٹو متحرک",
-   "link": "https://www.express.pk/story/2851855/bilawal-bhutto-mobilizes-to-further-empower-sindhs-local-government-system-2851855",
-   "desc": "تمام سیاسی جماعتوں، اسٹیک ہولڈرز سے ملاقات اور تجاویز لینے پر بھی اتفاق",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "شوبز چھوڑنے والی ثنا خان کی طلاق ہوگئی؟ شوہر مفتی انس کا بیان آگیا",
-   "link": "https://www.express.pk/story/2851853/has-sana-khan-divorce-mufti-anas-statement-2851853",
-   "desc": "سوشل میڈیا پر دعویٰ کیا جا رہا تھا کہ دونوں کے درمیان معاملات ٹھیک نہیں اور وہ علیحدگی کی جانب بڑھ رہے ہیں",
    "source": "Express Urdu",
    "cat": "pakistan"
   }
