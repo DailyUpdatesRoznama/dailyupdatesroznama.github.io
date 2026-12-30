@@ -222,7 +222,6 @@ fetch('news.json?v=' + Date.now())
     items.map(function(n){
       return '<article class="card"><h3>' + (n.title || '') + '</h3>' +
         '<p>' + (n.desc || '') + '</p>' +
-        '<p>' + (n.source || '') + '</p>' +
         '<a href="' + (n.link || '#') + '" target="_blank">مزید پڑھیں</a></article>';
     }).join('');
   var main = document.querySelector('main');
