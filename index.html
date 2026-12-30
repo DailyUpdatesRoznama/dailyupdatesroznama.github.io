@@ -250,6 +250,37 @@ async function fixTicker(){
 fixTicker();
 setInterval(fixTicker, 300000);
 </script>
+<script>
+function cleanTicker(){
+  var news = 'دادو میں سیپکو کے چھاپے، 25 نادہندگان گرفتار 🔴 ' +
+    'کراچی میں سردی کی لہر برقرار، درجہ حرارت 8.5 ڈگری 🔴 ' +
+    'پیٹرول 306 روپے، ڈیزل 313 روپے فی لیٹر 🔴 ' +
+    'سونا 384,436 روپے فی تولہ ہو گیا 🔴 ' +
+    'اسلام آباد میں خواتین کے لیے گلابی بسوں کا منصوبہ 🔴 ' +
+    'حیدرآباد میں ٹریفک بہتر بنانے کے لیے انڈر پاس کی تجویز';
+  var reds = [];
+  document.querySelectorAll('div').forEach(function(el){
+    var bg = window.getComputedStyle(el).backgroundColor;
+    if(bg === 'rgb(255, 0, 0)' || bg === 'rgb(211, 47, 47)' ||
+       bg === 'rgb(198, 40, 40)' || bg === 'rgb(183, 28, 28)'){
+      reds.push(el);
+    }
+  });
+  reds.forEach(function(el, index){
+    if(index === 0){
+      el.style.display = 'block';
+      el.innerHTML = '<marquee direction="right" scrollamount="6" ' +
+        'style="color:#fff;font-size:17px;padding:8px 0;display:block">' +
+        news + '</marquee>';
+    }else{
+      el.style.display = 'none';
+    }
+  });
+}
+cleanTicker();
+setTimeout(cleanTicker, 2000);
+setInterval(cleanTicker, 300000);
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
