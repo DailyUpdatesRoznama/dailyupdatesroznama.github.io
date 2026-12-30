@@ -146,6 +146,16 @@ if(currencyLink && !document.querySelector('a[href="masnoaat.html"]')){
   currencyLink.after(fuelLink);
 }
 </script>
+<script>
+var fuelLink2 = document.querySelector('a[href="masnoaat.html"]');
+if(fuelLink2 && !document.querySelector('a[href="rashan.html"]')){
+  var rashanLink = document.createElement('a');
+  rashanLink.href = 'rashan.html';
+  rashanLink.textContent = 'راشن کے ریٹ';
+  rashanLink.style.cssText = fuelLink2.style.cssText;
+  fuelLink2.after(rashanLink);
+}
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
