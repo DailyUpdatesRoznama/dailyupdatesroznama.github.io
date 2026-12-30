@@ -3,58 +3,61 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>پیٹرولیم مصنوعات کے ریٹ | Daily Updates Roznama</title>
+<title>پیٹرولیم مصنوعات کے نرخ</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#222}
-header{background:#e65100;color:#fff;text-align:center;padding:20px 10px}
-header h1{margin:0;font-size:28px}
-nav{background:#bf360c;text-align:center;padding:10px}
-nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
-main{max-width:800px;margin:0 auto;padding:10px}
-h2{background:#e65100;color:#fff;padding:10px 14px;margin:18px 0 10px 0;border-radius:8px;font-size:22px}
-.card{background:#fff;border-radius:8px;padding:14px;margin:10px 0;box-shadow:0 1px 4px rgba(0,0,0,0.15)}
-.row{display:flex;justify-content:space-between;margin:8px 0;padding-bottom:8px;border-bottom:1px solid #eee;font-size:17px;line-height:1.9}
-.date{color:#666;font-size:14px}
-footer{background:#e65100;color:#fff;text-align:center;padding:14px;margin-top:20px;font-size:14px}
+body{font-family:sans-serif;margin:0;background:#f5f5f5}
+.header{background:#00695c;color:#fff;text-align:center;padding:20px}
+.header h1{margin:0;font-size:30px}
+.editor{text-align:center;color:#00695c;font-weight:bold;margin:12px 0;font-size:17px}
+.card{background:#fff;margin:15px;padding:20px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.15);text-align:center}
+.name{font-size:22px;font-weight:bold}
+.rate{font-size:34px;color:#d32f2f;font-weight:bold;margin-top:8px}
+.back{display:block;text-align:center;margin:20px;font-size:19px;color:#00695c;font-weight:bold;text-decoration:none}
 </style>
 </head>
 <body>
-<header><h1>Daily Updates Roznama</h1></header>
-<nav>
-<a href="index.html">ہوم</a>
-<a href="dadu.html">دادو</a>
-<a href="hyderabad.html">حیدرآباد</a>
-<a href="karachi.html">کراچی</a>
-<a href="islamabad.html">اسلام آباد</a>
-<a href="crypto.html">کرپٹو</a>
-<a href="currency.html">کرنسی ریٹ</a>
-<a href="masnoaat.html">پیٹرولیم مصنوعات</a>
-<a href="rates.html">سونا اور دوسری دھات کے ریٹ</a>
-</nav>
-<main>
-<h2>پیٹرولیم مصنوعات کے ریٹ</h2>
-<p class="date">Daily Updates Roznama - <span id="today"></span></p>
-<article class="card" id="fuelList"></article>
-</main>
-<footer>Daily Updates Roznama © 2026</footer>
+<div class="header"><h1>⛽ پیٹرولیم مصنوعات کے نرخ</h1></div>
+<div class="editor">ایڈیٹر: غلام حسین ملاح<br>Editor: Ghulam Hussain Mallah</div>
+
+<div class="card">
+<div class="name">پیٹرول</div>
+<div class="rate" id="petrol">305 روپے فی لیٹر</div>
+</div>
+
+<div class="card">
+<div class="name">ڈیزل</div>
+<div class="rate" id="diesel">314 روپے فی لیٹر</div>
+</div>
+
+<a class="back" href="index.html">⬅ واپس مرکزی صفحے پر</a>
 
 <script>
-var fuels = [
- {name:"⛽ پیٹرول (سپر) فی لیٹر", rate:306},
- {name:"🚛 ہائی اسپیڈ ڈیزل فی لیٹر", rate:313},
- {name:"🏎️ ہائی آکٹین فی لیٹر", rate:385},
- {name:"🛢️ مٹی کا تیل فی لیٹر", rate:229.16},
- {name:"⚙️ لائٹ ڈیزل آئل فی لیٹر", rate:183.55},
- {name:"🔥 ایل پی جی فی کلو", rate:478.51}
-];
-document.getElementById('today').textContent =
-  new Date().toLocaleDateString('ur-PK');
-var html = "";
-fuels.forEach(function(f){
-  html += '<div class="row"><span>' + f.name + '</span><b>' +
-    f.rate.toLocaleString('en-PK') + ' روپے</b></div>';
-});
-document.getElementById('fuelList').innerHTML = html;
+async function autoRate(){
+  try{
+    var url = 'https://api.allorigins.win/raw?url=' +
+      encodeURIComponent('https://www.pakwheels.com/petrol-price-in-pakistan/');
+    var r = await fetch(url);
+    var t = await r.text();
+    var clean = t.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
+    var p = clean.match(/Petrol[^0-9]{0,40}([0-9]{3}\.[0-9]{1,2})/i);
+    var d = clean.match(/Diesel[^0-9]{0,40}([0-9]{3}\.[0-9]{1,2})/i);
+    if(p){
+      var pv = parseFloat(p[1]);
+      if(pv > 200 && pv < 450){
+        document.getElementById('petrol').textContent =
+          Math.round(pv) + ' روپے فی لیٹر';
+      }
+    }
+    if(d){
+      var dv = parseFloat(d[1]);
+      if(dv > 200 && dv < 450){
+        document.getElementById('diesel').textContent =
+          Math.round(dv) + ' روپے فی لیٹر';
+      }
+    }
+  }catch(e){}
+}
+autoRate();
 </script>
 </body>
 </html>
