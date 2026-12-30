@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-30 21:46",
+ "updated": "2026-12-30 22:43",
  "pakistan": [
+  {
+   "title": "کراچی میں غلط پارکنگ اور رانگ وے پر فوری ای چالان کا نظام متعارف",
+   "link": "https://www.express.pk/story/2851862/instant-e-challan-system-introduced-for-illegal-parking-and-wrong-way-driving-in-karachi-2851862",
+   "desc": "اس مقصد کے لیے ٹریفک پولیس اہلکاروں کو خصوصی تربیت بھی دی گئی ہے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "اسرائیل نے تہران میں کار دھماکے کے ذریعے ایرانی سائنسدان کو قتل کردیا، ایرانی میڈیا",
+   "link": "https://www.express.pk/story/2851861/israel-assassinated-iranian-scientist-in-tehran-car-explosion-report-2851861",
+   "desc": "اسرائیل کی جانب سے نشانہ بنائے گئے سائنس دان پاسداران انقلاب کی پیراملٹری فورس بسیج سے منسلک تھے، ایرانی میڈیا",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "کراچی، ناتھا خان پل کی ازسرنو تعمیر کا فیصلہ",
+   "link": "https://www.express.pk/story/2851860/karachi-decision-taken-to-reconstruct-natha-khan-bridge-2851860",
+   "desc": "چار بیم کاٹنے سے پل کو نقصان، مرمت میں ایک ماہ لگنے کا امکان، نشے کے عادی افراد کے خلاف گرینڈ آپریشن کی تیاری",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "نئے سال کی آمد پر واٹس ایپ کا صارفین کے لیے دلچسپ سرپرائز",
+   "link": "https://www.express.pk/story/2851859/whatsapp-adds-a-new-year-2851859",
+   "desc": "فیچر اینڈرائیڈ اور آئی فون صارفین کے لیے مرحلہ وار جاری کیا جارہا ہے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "پاکستانی کھلاڑیوں نے اسکاٹش جونیئر اوپن اسکواش چیمپین شپ میں 4 ٹائٹل جیت لیے",
+   "link": "https://www.express.pk/story/2851858/pakistani-players-won-4-titles-at-the-scottish-junior-open-squash-championship-2851858",
+   "desc": "پاکستان کے 6 کھلاڑی 5 ایونٹس کے فائنل میں پہنچے تھے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "خیبرپختونخوا میں گورنر راج کے خلاف پارٹی کارکنان کے احتجاج پر بلاول بھٹو کا نوٹس، 3 رکنی کمیٹی قائم",
+   "link": "https://www.express.pk/story/2851857/bilawal-notice-ppp-workers-protest-against-kpk-governor-rule-2851857",
+   "desc": "تین رکنی کمیٹی احتجاج کرنے والوں کی رائے سینٹرل ایگزیکٹو کمیٹی کے اگلے اجلاس میں پیش کرے، بلاول کی ہدایت",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "پیٹرولیم مصنوعات کی قیمتوں کے تعین کا اعلان",
+   "link": "https://www.express.pk/story/2851856/petrolium-prices-announce-for-31-dec-2026-2851856",
+   "desc": "پیٹرول کی قیمت برقرار، ہائی اسپیڈ ڈیزل 2 روپے سستا کرنے کا نوٹی فکیشن جاریذ",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "سندھ کے بلدیاتی نظام کو مزید بااختیار بنانے بلاول بھٹو متحرک",
    "link": "https://www.express.pk/story/2851855/bilawal-bhutto-mobilizes-to-further-empower-sindhs-local-government-system-2851855",
@@ -12,55 +61,6 @@
    "title": "شوبز چھوڑنے والی ثنا خان کی طلاق ہوگئی؟ شوہر مفتی انس کا بیان آگیا",
    "link": "https://www.express.pk/story/2851853/has-sana-khan-divorce-mufti-anas-statement-2851853",
    "desc": "سوشل میڈیا پر دعویٰ کیا جا رہا تھا کہ دونوں کے درمیان معاملات ٹھیک نہیں اور وہ علیحدگی کی جانب بڑھ رہے ہیں",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "اسلام آباد میں بین الاقوامی منشیات اسمگلنگ نیٹ ورک پکڑا گیا، 6 نائیجیرین باشندے گرفتار",
-   "link": "https://www.express.pk/story/2851852/international-drug-smuggling-network-busted-in-islamabad-6-nigerian-nationals-arrested-2851852",
-   "desc": "گروہ ہر ماہ تقریباً 40 سے 50 ہزار ڈالر مالیت کی منشیات منگواتا تھا اور اسے دیگر ممالکت بھیجتا تھا، ایس پی سٹی",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "فٹبالر نیمار پانچویں بار باپ بن گئے، بیٹی کی پیدائش پر خوشی کا اظہار",
-   "link": "https://www.express.pk/story/2851850/footballer-neymar-becomes-a-father-for-the-fifth-time-expresses-joy-over-the-birth-of-his-daughter-2851850",
-   "desc": "جوڑے نے انسٹاگرام اکاؤنٹ پر ایک ویڈیو شیئر کرکے بیٹی کی پیدائش کی خوشخبری دی",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "وزیراعظم آزاد کشمیر کے گھر کا کتا چوری ہونے پر پولیس کی کامیاب دوڑیں، شہر بھر کے کیمرے چھان لیے",
-   "link": "https://www.express.pk/story/2851848/police-scramble-into-action-following-the-theft-of-a-dog-from-the-azad-kashmir-prime-ministers-residence-2851848",
-   "desc": "پولیس نے دو روز میں گولڑہ کے علاقے سے کتے کو برآمد کر کے ملزمان کو گرفتار کرلیا، واقعے کا مقدمہ درج ہوا تھا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "پریزیڈنٹ کپ: پی ٹی وی اور کنگز مین اکیڈمی کی مسلسل دوسری فتح",
-   "link": "https://www.express.pk/story/2851847/president-cup-second-consecutive-victory-for-ptv-and-kingsmen-academy-2851847",
-   "desc": "دفاعی چیمپین کے ام آر ایل اور غنی کی ٹیموں کو مسلسل دوسری ناکامی اٹھانی پڑی",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "مشہور برازیلی فٹبالر کشتی حادثے میں ہلاک",
-   "link": "https://www.express.pk/story/2851846/missing-footballer-found-dead-2851846",
-   "desc": "افسوسناک واقعہ برازیل کی ریاست ریو ڈی جنیرو کے ساحلی علاقے بوزیوس میں پیش آیا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "سندھ طاس معاہدہ بدستور نافذالعمل ہے، پاکستان کے مفادات کا ہر قمیت تحفظ کیا جائےگا، سروسز چیفس",
-   "link": "https://www.express.pk/story/2851843/the-indus-waters-treaty-remains-in-force-and-pakistans-interests-will-be-protected-at-all-costs-service-chiefs-2851843",
-   "desc": "سروسز چیفس کانفرنس میں دہشت گردی کے نیٹ ورکس، بیرونی سرپرستوں کے خلاف کارروائیاں جاری رکھنے کے عزم کا اظہار کیا گیا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "دبئی میں ہمایوں سعید اور نیتو کپور کی ملاقات، ساتھ مل کر گانا بھی گایا",
-   "link": "https://www.express.pk/story/2851842/humayun-saeed-and-neetu-kapoor-meet-in-dubai-they-even-sang-a-song-together-2851842",
-   "desc": "وائرل ویڈیو میں دونوں فنکار پاکستانی ڈرامے ’’میرے پاس تم ہو‘‘ کا مقبول ٹائٹل سانگ گاتے دکھائی دیے",
    "source": "Express Urdu",
    "cat": "pakistan"
   }
@@ -77,20 +77,6 @@
    "title": "معروف انگلش کرکٹر پر دو خواتین سے جنسی زیادتی اور مشروب میں نشہ آور چیز ملانے کے الزامات",
    "link": "https://www.express.pk/story/2851839/prominent-english-cricketer-faces-allegations-of-sexually-assaulting-two-women-and-spiking-their-drinks-2851839",
    "desc": "پولیس نے معاملے کی تحقیقات مکمل کرکے شواہد پراسیکیوشن حکام کو بھجوا دیے ہیں",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  },
-  {
-   "title": "میلبورن ٹیسٹ ڈرا ہونے سے ورلڈ ٹیسٹ چیمپئن شپ فائنل کی دوڑ مزید دلچسپ",
-   "link": "https://www.express.pk/story/2851803/rain-impacts-new-zealand-wtc-final-race-2851803",
-   "desc": "بارش کے باعث میچ ڈرا ہونے سے آسٹریلیا اور نیوزی لینڈ کو 4، 4 پوائنٹس مل گئے",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  },
-  {
-   "title": "بارش نے آسٹریلیا اور نیوزی لینڈ کے درمیان تیسرے ٹیسٹ کا سنسنی خیز اختتام روک دیا",
-   "link": "https://www.express.pk/story/2851801/rain-forces-draw-in-australia-new-zealand-test-2851801",
-   "desc": "نیتھن اسمتھ کی 6 وکٹیں بھی نیوزی لینڈ کو فتح نہ دلا سکیں، سیریز میں کیویز کو 0-1 کی برتری حاصل",
    "source": "Express Urdu",
    "cat": "cricket"
   }
