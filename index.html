@@ -136,6 +136,16 @@ if(cryptoLink && !document.querySelector('a[href="currency.html"]')){
   cryptoLink.after(currencyLink);
 }
 </script>
+<script>
+var currencyLink = document.querySelector('a[href="currency.html"]');
+if(currencyLink && !document.querySelector('a[href="masnoaat.html"]')){
+  var fuelLink = document.createElement('a');
+  fuelLink.href = 'masnoaat.html';
+  fuelLink.textContent = 'پیٹرولیم مصنوعات';
+  fuelLink.style.cssText = currencyLink.style.cssText;
+  currencyLink.after(fuelLink);
+}
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
