@@ -199,6 +199,53 @@ if(mainTitle && !document.getElementById('editorName')){
   mainTitle.after(editor);
 }
 </script>
+<script>
+var fallbackNews = [
+  'دادو میں سیپکو کے چھاپے، 25 نادہندگان گرفتار',
+  'کراچی میں سردی کی لہر برقرار، درجہ حرارت 8.5 ڈگری',
+  'پیٹرول 306 روپے، ڈیزل 313 روپے فی لیٹر',
+  'سونا 384,436 روپے فی تولہ ہو گیا',
+  'اسلام آباد میں خواتین کے لیے گلابی بسوں کا منصوبہ',
+  'حیدرآباد میں ٹریفک بہتر بنانے کے لیے انڈر پاس کی تجویز'
+];
+
+function showTicker(headlines){
+  var text = headlines.join('  🔴  ');
+  var all = document.querySelectorAll('div, span, p, marquee');
+  var done = false;
+  all.forEach(function(el){
+    var bg = window.getComputedStyle(el).backgroundColor;
+    if(!done && (bg === 'rgb(255, 0, 0)' || bg === 'rgb(211, 47, 47)' ||
+       bg === 'rgb(198, 40, 40)' || bg === 'rgb(183, 28, 28)')){
+      el.innerHTML = '<marquee direction="right" scrollamount="6" ' +
+        'style="color:#fff;font-size:16px;padding:6px 0">' +
+        text + '</marquee>';
+      done = true;
+    }
+  });
+  if(!done){
+    var bar = document.createElement('div');
+    bar.style.cssText = 'background:red;color:#fff;padding:8px 0;font-size:16px';
+    bar.innerHTML = '<marquee direction="right" scrollamount="6">' +
+      text + '</marquee>';
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+}
+
+async function fixTicker(){
+  showTicker(fallbackNews);
+  try{
+    var r = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' +
+      encodeURIComponent('https://www.dawnnews.tv/feeds/latest'));
+    var d = await r.json();
+    if(d.items && d.items.length > 0){
+      showTicker(d.items.slice(0,10).map(function(i){return i.title;}));
+    }
+  }catch(e){}
+}
+fixTicker();
+setInterval(fixTicker, 300000);
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
