@@ -190,14 +190,18 @@ loadTicker2();
 setInterval(loadTicker2, 300000);
 </script>
 <script>
-var mainTitle = document.querySelector('h1');
-if(mainTitle && !document.getElementById('editorName')){
-  var editor = document.createElement('div');
-  editor.id = 'editorName';
-  editor.style.cssText = 'text-align:center;font-size:16px;margin:6px 0;color:#fff';
-  editor.innerHTML = 'ایڈیٹر: غلام حسین ملاح<br>Editor: Ghulam Hussain Mallah';
-  mainTitle.after(editor);
-}
+var allEls = document.querySelectorAll('div, p, span, h1, h2');
+allEls.forEach(function(el){
+  if(el.children.length === 0 &&
+     el.textContent.trim() === 'DailyUpdatesRoznama' &&
+     !document.getElementById('editorName2')){
+    var editor = document.createElement('div');
+    editor.id = 'editorName2';
+    editor.style.cssText = 'text-align:center;font-size:17px;margin:8px 0;color:#00695c;font-weight:bold';
+    editor.innerHTML = 'ایڈیٹر: غلام حسین ملاح<br>Editor: Ghulam Hussain Mallah';
+    el.after(editor);
+  }
+});
 </script>
 <script>
 var fallbackNews = [
