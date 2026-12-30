@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>راشن کے ریٹ | Daily Updates Roznama</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#222}
+header{background:#2e7d32;color:#fff;text-align:center;padding:20px 10px}
+header h1{margin:0;font-size:28px}
+nav{background:#1b5e20;text-align:center;padding:10px}
+nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
+main{max-width:800px;margin:0 auto;padding:10px}
+h2{background:#2e7d32;color:#fff;padding:10px 14px;margin:18px 0 10px 0;border-radius:8px;font-size:22px}
+.card{background:#fff;border-radius:8px;padding:14px;margin:10px 0;box-shadow:0 1px 4px rgba(0,0,0,0.15)}
+.row{display:flex;justify-content:space-between;margin:8px 0;padding-bottom:8px;border-bottom:1px solid #eee;font-size:17px;line-height:1.9}
+.date{color:#666;font-size:14px}
+footer{background:#2e7d32;color:#fff;text-align:center;padding:14px;margin-top:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header><h1>Daily Updates Roznama</h1></header>
+<nav>
+<a href="index.html">ہوم</a>
+<a href="dadu.html">دادو</a>
+<a href="hyderabad.html">حیدرآباد</a>
+<a href="karachi.html">کراچی</a>
+<a href="islamabad.html">اسلام آباد</a>
+<a href="crypto.html">کرپٹو</a>
+<a href="currency.html">کرنسی ریٹ</a>
+<a href="masnoaat.html">پیٹرولیم مصنوعات</a>
+<a href="rashan.html">راشن کے ریٹ</a>
+<a href="rates.html">سونا اور دوسری دھات کے ریٹ</a>
+</nav>
+<main>
+<h2>راشن کے ریٹ</h2>
+<p class="date">Daily Updates Roznama - <span id="today"></span></p>
+<article class="card" id="rashanList"></article>
+</main>
+<footer>Daily Updates Roznama © 2026</footer>
+
+<script>
+var rashan = [
+ {name:"🌾 آٹا 20 کلو تھیلا", rate:3408},
+ {name:"🌾 فائن آٹا فی کلو", rate:200},
+ {name:"🍚 چینی فی کلو", rate:135},
+ {name:"🧈 گھی ڈھائی کلو ٹن", rate:1645},
+ {name:"🫗 کوکنگ آئل 5 لیٹر", rate:3140},
+ {name:"🍚 باسمتی چاول فی کلو", rate:320},
+ {name:"🍚 کائنات چاول فی کلو", rate:285},
+ {name:"🫘 دال چنا فی کلو", rate:200},
+ {name:"🫘 دال مسور فی کلو", rate:250},
+ {name:"🫘 دال مونگ فی کلو", rate:320},
+ {name:"🫘 دال ماش فی کلو", rate:400},
+ {name:"🫘 سفید چنے فی کلو", rate:190},
+ {name:"☕ چائے فی کلو", rate:2000},
+ {name:"🥚 انڈے فی درجن", rate:302},
+ {name:"🥔 آلو فی کلو", rate:59},
+ {name:"🧅 پیاز فی کلو", rate:94},
+ {name:"🌶️ لال مرچ فی کلو", rate:650},
+ {name:"🟡 ہلدی فی کلو", rate:180},
+ {name:"🍯 گڑ فی کلو", rate:170},
+ {name:"🍬 شکر فی کلو", rate:190}
+];
+document.getElementById('today').textContent =
+  new Date().toLocaleDateString('ur-PK');
+var html = "";
+rashan.forEach(function(r){
+  html += '<div class="row"><span>' + r.name + '</span><b>' +
+    r.rate.toLocaleString('en-PK') + ' روپے</b></div>';
+});
+document.getElementById('rashanList').innerHTML = html;
+</script>
+</body>
+</html>
