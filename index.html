@@ -189,6 +189,16 @@ async function loadTicker2(){
 loadTicker2();
 setInterval(loadTicker2, 300000);
 </script>
+<script>
+var mainTitle = document.querySelector('h1');
+if(mainTitle && !document.getElementById('editorName')){
+  var editor = document.createElement('div');
+  editor.id = 'editorName';
+  editor.style.cssText = 'text-align:center;font-size:16px;margin:6px 0;color:#fff';
+  editor.innerHTML = 'ایڈیٹر: غلام حسین ملاح<br>Editor: Ghulam Hussain Mallah';
+  mainTitle.after(editor);
+}
+</script>
 </body><style>
 .ticker{overflow:hidden!important;white-space:nowrap!important;animation:none!important}
 .ticker .chalti{display:inline-block;white-space:nowrap;animation:chaltiPatti 30s linear infinite}
