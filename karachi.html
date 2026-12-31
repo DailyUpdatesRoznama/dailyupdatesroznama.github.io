@@ -54,7 +54,12 @@ khi2.innerHTML =
 var mm3 = document.querySelector('main');
 mm3.insertBefore(khi2, mm3.firstChild);
 </script>
-
+<script>
+var d=new Date().toLocaleDateString('ur-PK',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+document.querySelectorAll('.khabarDate').forEach(function(el){
+  el.textContent='📅 '+d;
+});
+</script>
 <p><a href="index.html">واپس پہلے صفحے پر جائیں</a></p>
 </main>
 </body>
