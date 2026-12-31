@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-31 07:50",
+ "updated": "2026-12-31 08:52",
  "pakistan": [
+  {
+   "title": "کراچی، اورنگی ٹاون سیکٹر ساڑھے گیارہ میں واقع گودام میں لگی آتشزدگی پر قابو پا لیا گیا",
+   "link": "https://www.express.pk/story/2851902/a-fire-that-broke-out-in-a-warehouse-located-in-sector-11-orangi-town-karachi-has-been-brought-under-control-2851902",
+   "desc": "آگ لگنے کی وجوہات بھی تاحال سامنے نہیں آسکی ہیں",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "پاکستانی عوام کی اکثریت نئے انتظامی یونٹس اور چھوٹے صوبوں کے قیام کے حق میں",
+   "link": "https://www.express.pk/story/2851901/the-majority-of-pakistanis-are-in-favor-of-establishing-new-administrative-units-and-smaller-provinces-2851901",
+   "desc": "چھوٹے صوبوں کے قیام سے مقامی سطح پر ترقیاتی منصوبوں کو فروغ ملے گا، شہری",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "کراچی، سال 2026 کا آخری سورج طلوع، شہر قائد میں نئے سال کے استقبال کی تیاریاں",
+   "link": "https://www.express.pk/story/2851900/karachi-the-final-sunrise-of-2026-preparations-underway-in-the-city-of-the-quaid-to-welcome-the-new-year-2851900",
+   "desc": "محکمہ موسمیات کے مطابق کراچی میں سردی کی لہر برقرار رہے گی",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 زخمیوں سمیت 4 ملزمان گرفتار",
+   "link": "https://www.express.pk/story/2851899/karachi-police-encounters-in-various-parts-of-the-city-4-suspects-arrested-including-2-who-sustained-injuries-2851899",
+   "desc": "ملزمان کے قبضے سے غیر قانونی اسلحہ، ایمونیشن، موبائل فون اور نقدی برآمد",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "سول اسپتال کوئٹہ دھماکے کے شہید وکیل کی بیٹی ڈاکٹر بن گئیں، والد کا خواب پورا کردیا",
    "link": "https://www.express.pk/story/2851898/the-daughter-of-a-lawyer-martyred-in-the-civil-hospital-quetta-blast-has-become-a-doctor-fulfilling-her-fathers-dream-2851898",
@@ -35,34 +63,6 @@
    "desc": "عمارت کی دوسری منزل پر واقع الیکٹریکل روم میں آگ لگی، قاسم نواز عباسی",
    "source": "Express Urdu",
    "cat": "pakistan"
-  },
-  {
-   "title": "کراچی، سپرہائی وے نیو سبزی منڈی کے قریب تیز رفتار کار الٹ گئی ایک شخص جاں بحق",
-   "link": "https://www.express.pk/story/2851893/karachi-a-speeding-car-overturned-near-the-new-sabzi-mandi-on-the-super-highway-resulting-in-the-death-of-one-person-2851893",
-   "desc": "متوفی کی لاش کو عباسی شہید اسپتال منتقل کردیا گیا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "کراچی میں متعدد ڈکیتیوں کی وارداتوں میں ملوث ماسٹر مائنڈ گرفتار",
-   "link": "https://www.express.pk/story/2851892/mastermind-behind-multiple-robbery-incidents-in-karachi-arrested-2851892",
-   "desc": "پولیس نے ملزم کے قبضے سے 9 ایم ایم پستول، لوڈڈ میگزین اور 3 زندہ گولیاں برآمد کرلیں",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "بھارتی جیل میں جاں بحق پاکستانی ماہی گیر کی میت کراچی پہنچ گئی",
-   "link": "https://www.express.pk/story/2851891/the-body-of-a-pakistani-fisherman-who-died-in-an-indian-jail-has-arrived-in-karachi-2851891",
-   "desc": "پاکستانی ماہی گیر کی شناخت اختیار علی ولد امام جوکھیو سے ہوئی",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "کراچی، شہر کے مختلف علاقوں میں فائرنگ کے واقعات میں 2 افراد زخمی",
-   "link": "https://www.express.pk/story/2851890/karachi-two-people-injured-in-separate-firing-incidents-across-various-parts-of-the-city-2851890",
-   "desc": "زخمیوں کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
   }
  ],
  "cricket": [
@@ -70,13 +70,6 @@
    "title": "ارباب نیاز کرکٹ اسٹیڈیم میں نئے سال کی تقریب کی تیاریاں شروع، داخلہ مفت ہوگا",
    "link": "https://www.express.pk/story/2851849/preparations-for-the-new-year-celebration-at-arbab-niaz-cricket-stadium-have-begun-2851849",
    "desc": "پی سی بی کے سینئر حکام نے اسٹیڈیم کا دورہ کرکے تقریب کے انتظامات کا جائزہ لیا",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  },
-  {
-   "title": "معروف انگلش کرکٹر پر دو خواتین سے جنسی زیادتی اور مشروب میں نشہ آور چیز ملانے کے الزامات",
-   "link": "https://www.express.pk/story/2851839/prominent-english-cricketer-faces-allegations-of-sexually-assaulting-two-women-and-spiking-their-drinks-2851839",
-   "desc": "پولیس نے معاملے کی تحقیقات مکمل کرکے شواہد پراسیکیوشن حکام کو بھجوا دیے ہیں",
    "source": "Express Urdu",
    "cat": "cricket"
   }
