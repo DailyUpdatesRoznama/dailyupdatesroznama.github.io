@@ -21,7 +21,11 @@ a{color:#14532d}
 <p style="color:#666;font-size:14px;text-align:center">دادو کی ایک گلی میں سرد صبح کا منظر</p>
   <!-- Nayi khabar yahan is ke neeche lagayein -->
 <section style="font-family:sans-serif;padding:12px">
-<h2>دادو کی خبریں</h2>
+<h2>دادو کی خبریں</h2><p id="ajDate" style="text-align:center;font-weight:bold;color:#00695c"></p>
+<script>
+document.getElementById('ajDate').textContent =
+new Date().toLocaleDateString('ur-PK',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+</script>
 
 <article style="background:#fff;padding:14px;margin:10px 0;border-radius:10px">
 <h3>کتے کے کاٹنے سے زخمی چار سالہ بچہ دم توڑ گیا</h3>
