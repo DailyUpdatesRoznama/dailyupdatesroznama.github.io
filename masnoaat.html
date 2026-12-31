@@ -6,13 +6,13 @@
 <title>پیٹرولیم مصنوعات کے نرخ</title>
 <style>
 body{font-family:sans-serif;margin:0;background:#f5f5f5}
-.header{background:#00695c;color:#fff;text-align:center;padding:20px}
-.header h1{margin:0;font-size:30px}
-.editor{text-align:centercolor:#00695c;font-weight:bold;margin:12px 0;font-size:17px}
-.card{background:#fff;margin:15px;padding:20px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.15);text-align:center}
-.name{font-size:22px;font-weight:bold}
-.rate{font-size:34px;color:#d32f2f;font-weight:bold;margin-top:8px}
-.back{display:block;text-align:center;margin:20px;font-size:19px;color:#00695c;font-weight:bold;text-decoration:none}
+.header{background:#00695c;color:#fff;text-align:center;padding:16px}
+.header h1{margin:0;font-size:26px}
+.editor{text-align:center;color:#000;background:#fff;font-weight:bold;margin:12px;padding:10px;border-radius:10px;font-size:20px;line-height:1.6}
+.card{background:#fff;margin:12px;padding:16px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.15);text-align:center}
+.name{font-size:20px;font-weight:bold}
+.rate{font-size:25px;color:#d32f2f;font-weight:bold;margin-top:6px}
+.back{display:block;text-align:center;margin:18px;font-size:18px;color:#00695c;font-weight:bold;text-decoration:none}
 </style>
 </head>
 <body>
@@ -21,12 +21,12 @@ body{font-family:sans-serif;margin:0;background:#f5f5f5}
 
 <div class="card">
 <div class="name">پیٹرول</div>
-<div class="rate" id="petrol">305 روپے فی لیٹر</div>
+<div class="rate" id="petrol">306 روپے فی لیٹر</div>
 </div>
 
 <div class="card">
 <div class="name">ڈیزل</div>
-<div class="rate" id="diesel">314 روپے فی لیٹر</div>
+<div class="rate" id="diesel">311 روپے فی لیٹر</div>
 </div>
 
 <a class="back" href="index.html">⬅ واپس مرکزی صفحے پر</a>
@@ -34,26 +34,17 @@ body{font-family:sans-serif;margin:0;background:#f5f5f5}
 <script>
 async function autoRate(){
   try{
-    var url = 'https://api.allorigins.win/raw?url=' +
-      encodeURIComponent('https://www.pakwheels.com/petrol-price-in-pakistan/');
-    var r = await fetch(url);
-    var t = await r.text();
-    var clean = t.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
-    var p = clean.match(/Petrol[^0-9]{0,40}([0-9]{3}\.[0-9]{1,2})/i);
-    var d = clean.match(/Diesel[^0-9]{0,40}([0-9]{3}\.[0-9]{1,2})/i);
-    if(p){
-      var pv = parseFloat(p[1]);
-      if(pv > 200 && pv < 450){
-        document.getElementById('petrol').textContent =
-          Math.round(pv) + ' روپے فی لیٹر';
-      }
+    var url='https://api.allorigins.win/raw?url='+encodeURIComponent('https://www.pakwheels.com/petrol-price-in-pakistan/');
+    var r=await fetch(url);
+    var t=await r.text();
+    var c=t.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
+    var p=c.match(/Petrol[^0-9]{0,40}([0-9]{3}\.[0-9]{1,2})/i);
+    var d=c.match(/Diesel[^0-9]{0,40}([0-9]{3}\.[0-9]{1,2})/i);
+    if(p&&parseFloat(p[1])>200&&parseFloat(p[1])<450){
+      document.getElementById('petrol').textContent=Math.round(parseFloat(p[1]))+' روپے فی لیٹر';
     }
-    if(d){
-      var dv = parseFloat(d[1]);
-      if(dv > 200 && dv < 450){
-        document.getElementById('diesel').textContent =
-          Math.round(dv) + ' روپے فی لیٹر';
-      }
+    if(d&&parseFloat(d[1])>200&&parseFloat(d[1])<450){
+      document.getElementById('diesel').textContent=Math.round(parseFloat(d[1]))+' روپے فی لیٹر';
     }
   }catch(e){}
 }
