@@ -1,10 +1,24 @@
 {
- "updated": "2027-01-01 00:43",
+ "updated": "2027-01-01 01:38",
  "pakistan": [
+  {
+   "title": "سال 2027 کا پہلا مقدمہ کس پولیس اسٹیشن میں درج ہوا؟",
+   "link": "https://www.express.pk/story/2852044/in-which-police-station-was-the-first-case-of-the-year-2027-registered-2852044",
+   "desc": "جرم کرنے والوں کے ساتھ کوئی رعایت نہیں برتی جائے گی، ڈی آئی جی آپریشنز",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "کراچی: مختلف ٹریفک حادثات میں 2 افراد جاں بحق، 1 زخمی",
    "link": "https://www.express.pk/story/2852043/karachi-2-people-killed-1-injured-in-separate-traffic-accidents-2852043",
    "desc": "متعلقہ تھانوں کی پولیس دونوں ٹریفک حادثات کی مزید تحقیقات کر رہی ہے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "الوداع 2026: پاکستان نئی امیدوں اور عزم کے ساتھ سال 2027 میں داخل",
+   "link": "https://www.express.pk/story/2852042/pakistan-step-forward-and-welcome-new-year-2027-2852042",
+   "desc": "کراچی، لاہور، پشاور، اسلام آباد سمیت دیگر علاقوں میں نئے سال پر شاندار آتشبازی، آسمان رنگ و نور سے جگمگا اٹھا",
    "source": "Express Urdu",
    "cat": "pakistan"
   },
@@ -49,20 +63,6 @@
    "desc": "سندھ گیمز میں مجموعی طور پر 48 کھیلوں کے مقابلے جاری ہیں",
    "source": "Express Urdu",
    "cat": "pakistan"
-  },
-  {
-   "title": "کراچی میں 2026 کے دوران پیش آنے والے لرزہ خیز واقعات، جنہوں نے شہر کو ہلا کر رکھ دیا",
-   "link": "https://www.express.pk/story/2852033/incidents-that-took-place-in-karachi-during-2026-which-shook-the-city-to-its-core-2852033",
-   "desc": "چھ سالہ بچے کو زیادتی کے الزام میں حراست میں لیا گیا، نوجوان کا کٹا ہوا ہاتھ گھر بھیجا گیا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "نوشکی میں سیکیورٹی فورسز کے آپریشنز میں فتنہ الہندوستان کے 23 دہشت گرد ہلاک، 18 فوجی جوان شہید",
-   "link": "https://www.express.pk/story/2852032/security-forces-killed-23-terrorirst-18-jawan-martyr-down-2852032",
-   "desc": "نوشکی اور گردونواح میں دہشت گردوں کی موجودگی کی اطلاع پر انٹیلی جنس بیسڈ آپریشنز کیے گئے، آئی ایس پی آر",
-   "source": "Express Urdu",
-   "cat": "pakistan"
   }
  ],
  "cricket": [
@@ -91,13 +91,6 @@
    "title": "کم عمر بیٹر نے ایک ہی اوور میں 66 رنز بنا کر دنیائے کرکٹ کو حیران کردیا",
    "link": "https://www.express.pk/story/2851998/indian-cricketer-scores-66-runs-in-an-over-after-8-no-balls-2851998",
    "desc": "نہمے متل نے صرف 59 گیندوں پر 110 رنز کی دھواں دار اننگز کھیلی جس میں 16 چوکے اور 7 چھکے شامل تھے",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  },
-  {
-   "title": "وقار یونس اور محمد عرفان کا ہوم گراؤنڈ بورے والا کرکٹ اسٹیڈیم عدم توجہی کا شکار",
-   "link": "https://www.express.pk/story/2851976/home-ground-of-waqar-younis-and-mohammad-irfan-left-to-decay-2851976",
-   "desc": "کھلاڑیوں اور اسپورٹس آرگنائزر نے اسپورٹس بورڈ پنجاب کے حکام سے نوٹس لینے کا مطالبہ کیا ہے",
    "source": "Express Urdu",
    "cat": "cricket"
   }
