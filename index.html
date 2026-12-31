@@ -70,7 +70,24 @@ footer b{color:#fff;font-size:20px}
 <h2>1 جنوری سے پہلی بار بیرون ملک جانے والوں کے لیے نیا نظام</h2>
 <p>پاکستان یکم جنوری سے پہلی مرتبہ سفر کرنے والوں کی امیگریشن کلیئرنس پہلے ہی مکمل کرے گا، تاکہ مسافروں کو ایئرپورٹ پر بلاوجہ روکے جانے سے بچایا جا سکے۔</p>
 </section>
-
+<section class="weather" id="weather">
+<h2>🌦️ موسم</h2>
+<div class="cities">
+<div class="city">کراچی<b data-lat="24.86" data-lon="67.00">--°</b></div>
+<div class="city">لاہور<b data-lat="31.55" data-lon="74.34">--°</b></div>
+<div class="city">اسلام آباد<b data-lat="33.72" data-lon="73.04">--°</b></div>
+<div class="city">حیدرآباد<b data-lat="25.39" data-lon="68.36">--°</b></div>
+<div class="city">دادو<b data-lat="26.73" data-lon="67.77">--°</b></div>
+</div>
+</section>
+<script>
+document.querySelectorAll('.city b').forEach(function(el){
+fetch('https://api.open-meteo.com/v1/forecast?latitude='+el.dataset.lat+'&longitude='+el.dataset.lon+'&current=temperature_2m')
+.then(function(r){return r.json();})
+.then(function(j){el.textContent=Math.round(j.current.temperature_2m)+'°C';})
+.catch(function(){});
+});
+</script>
 <h2 class="sec" id="pakistan">پاکستان</h2>
 <div class="grid">
 
