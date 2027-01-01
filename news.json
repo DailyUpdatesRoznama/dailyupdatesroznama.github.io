@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-02 02:35",
+ "updated": "2027-01-02 03:37",
  "pakistan": [
+  {
+   "title": "کارپوریٹ سامراج",
+   "link": "https://www.express.pk/story/2852211/corporate-samraj-2852211",
+   "desc": "’’کارپوریٹ سامراج ،سماج، سیاست، معیشت، علم اور مزاحمت‘‘ ڈاکٹر اصغر دشتی کی تصنیف ہے، جوکہ بائیں بازو سے وابستہ سیاسی ایکٹیوسٹ ہیں",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "صنعتوں کے لیے سستی بجلی اور معاشی ترقی",
    "link": "https://www.express.pk/story/2852208/sanaton-ke-liye-sasti-bijli-aur-maashi-taraqqi-2852208",
@@ -54,13 +61,6 @@
    "title": "امریکی بمباری سے نشانہ بننے تنصیب میں تیار ڈرونز دفاعی نوعیت کے تھے، کیوبا",
    "link": "https://www.express.pk/story/2852201/drones-manufactured-at-facility-targeted-by-us-bombing-were-defensive-in-nature-says-cuba-2852201",
    "desc": "کیوبا کے حکام نے امریکی کارروائیوں کے بعد پہلی مرتبہ بین الاقوامی میڈیا کو مذکورہ تنصیبات کا دورہ کرایا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "واٹس ایپ سے متعلق تحقیق میں ہوشرُبا انکشاف، صارفین خبردار!",
-   "link": "https://www.express.pk/story/2852200/whatsapp-may-be-spying-2852200",
-   "desc": "پیرس کی آزاد کنسلٹنسی ادارے سمبولک سافٹ ویئر نے واٹس ایپ کے میک ورژنکا تکنیکی تجزیہ کیا",
    "source": "Express Urdu",
    "cat": "pakistan"
   }
