@@ -1,6 +1,27 @@
 {
- "updated": "2027-01-01 04:35",
+ "updated": "2027-01-01 05:59",
  "pakistan": [
+  {
+   "title": "کراچی میں ہوائی فائرنگ سے 13 سالہ بچے کی ہلاکت، ملزم اسلحے سمیت گرفتار",
+   "link": "https://www.express.pk/story/2852067/13-year-old-boy-killed-in-aerial-firing-in-karachi-suspect-arrested-with-weapons-2852067",
+   "desc": "ملزم سے ہوائی فائرنگ میں استعمال ہونے والا اسلحہ بھی برآمد کرگیا، پولیس",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "پیٹرولیم مصنوعات کی قیمتوں کے تعین کا اعلان، نوٹیفکیشن جاری",
+   "link": "https://www.express.pk/story/2852066/announcement-regarding-the-determination-of-petroleum-product-prices-notification-issued-2852066",
+   "desc": "نئی قیمتوں کا اطلاق یکم جنوری 2027 رات 12 بجے تک کے لیے ہوگا",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "قطب شمالی کی سرد ہواؤں کا پاکستان پر وار، کراچی میں بھی شدید سردی کا امکان",
+   "link": "https://www.express.pk/story/2852065/cold-winds-from-the-north-pole-hit-pakistan-severe-cold-likely-in-karachi-too-2852065",
+   "desc": "نیا سلسلہ کراچی سمیت دیہی سندھ میں سرما کی بارشوں کا سبب بن سکتا ہے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "کراچی، ڈی ایچ اے فیز 8 میں رہائشی عمارت میں لگی آگ پر قابو پا لیا گیا",
    "link": "https://www.express.pk/story/2852064/a-fire-that-broke-out-in-a-residential-building-in-dha-phase-8-karachi-has-been-brought-under-control-2852064",
@@ -42,27 +63,6 @@
    "desc": "شہری اسکوٹی پر ٹریفک میں پھنس جائیں تو سفری اخراجات میں اضافہ ہو سکتا ہے",
    "source": "Express Urdu",
    "cat": "pakistan"
-  },
-  {
-   "title": "تیل سستا، پبلک ٹرانسپورٹ کرائے مہنگے، رعایتیں کاغذوں تک محدود",
-   "link": "https://www.express.pk/story/2852056/fuel-is-cheap-public-transport-fares-are-high-and-concessions-remain-limited-to-paper-2852056",
-   "desc": "پٹرول اورڈیزل مہنگا ہو توٹرانسپورٹرز فوری کرایہ بڑھا دیتےہیں، سستا ہونے پر خاموش، مسافر پریشان",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "گزرے سال کا نوحہ",
-   "link": "https://www.express.pk/story/2852054/guzray-saal-ka-noha-2852054",
-   "desc": "خدا خدا کرکے 2026 کا سال گزر گیا ۔ نیا سال 2027طلوع ہو چکا ہے ۔آج نئے سال کا اوّلین دن ہے۔ سب اہلِ وطن کو نیا سال مبارک ۔",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "2026 ایک جائزہ",
-   "link": "https://www.express.pk/story/2852052/2026-ek-jaiza-2852052",
-   "desc": "2026 میں روس،یوکرین جنگ جاری رہی۔ روس نیٹو افواج کو اپنی سرحدوں سے دور رکھنے کے لیے یوکرین پر حملہ آور ہوا تھا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
   }
  ],
  "cricket": [
@@ -77,13 +77,6 @@
    "title": "2026 میں ٹی ٹوئنٹی کے سب سے کامیاب وکٹ ٹیکر، شاداب خان دنیا بھر میں پہلے نمبر پر",
    "link": "https://www.express.pk/story/2852006/shadab-khan-is-the-most-successful-t20-wicket-taker-in-the-world-in-2026-2852006",
    "desc": "پاکستان ہی کے سفیان مقیم 45 میچز میں 71 وکٹوں کے ساتھ فہرست میں چوتھے نمبر پر موجود ہیں",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  },
-  {
-   "title": "بنو شاہین پروگرام کا اجرا، نئے سال میں طلبا کیلیے 50 ارب کے وظائف کا اعلان",
-   "link": "https://www.express.pk/story/2852000/launch-of-the-banu-shaheen-program-announcement-of-50-billion-rupees-in-scholarships-for-students-in-the-new-year-2852000",
-   "desc": "طلبا کے لیے فنڈ قائم کیا جارہا ہے، بیرون ملک وظائف پر جانے والے طلبا کے اخراجات اس فنڈ سے ادا کیے جائیں گے",
    "source": "Express Urdu",
    "cat": "cricket"
   }
