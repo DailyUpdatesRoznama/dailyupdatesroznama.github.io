@@ -1,6 +1,20 @@
 {
- "updated": "2027-01-01 05:59",
+ "updated": "2027-01-01 07:04",
  "pakistan": [
+  {
+   "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 ملزمان زخمی حالت میں گرفتار",
+   "link": "https://www.express.pk/story/2852069/karachi-police-encounters-in-various-parts-of-the-city-2-suspects-arrested-in-injured-condition-2852069",
+   "desc": "زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "امریکا کے ممکنہ حملے پر ایرانی وزیر خارجہ کا دو ٹوک جواب",
+   "link": "https://www.express.pk/story/2852068/iranian-foreign-ministers-blunt-response-to-possible-us-attack-2852068",
+   "desc": "ہماری مسلح افواج مکمل طور پر تیار اور ہائی الرٹ ہیں، عباس عراقچی",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "کراچی میں ہوائی فائرنگ سے 13 سالہ بچے کی ہلاکت، ملزم اسلحے سمیت گرفتار",
    "link": "https://www.express.pk/story/2852067/13-year-old-boy-killed-in-aerial-firing-in-karachi-suspect-arrested-with-weapons-2852067",
@@ -49,20 +63,6 @@
    "desc": "تکنیکی بنیادوں پر کسی کو انصاف سے محروم نہیں کیا جا سکتا، بلدیاتی ملازمین کی اپیلوں پر فیصلہ",
    "source": "Express Urdu",
    "cat": "pakistan"
-  },
-  {
-   "title": "اتحادیوں کا دباؤ، پنجاب کے سیاسی منظر نامے میں دراڑیں واضح",
-   "link": "https://www.express.pk/story/2852059/pressure-from-allies-cracks-in-punjabs-political-landscape-become-clear-2852059",
-   "desc": "مریم پر طیارے پر تنقید، بیٹی کو مہنگی مرسڈیز کا تحفہ، حمزہ کی فعال سیاست میں واپسی",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ای اسکوٹی سروس کی کامیابی پر سوال اٹھنے لگے",
-   "link": "https://www.express.pk/story/2852057/questions-have-begun-to-arise-regarding-the-success-of-the-e-scooter-service-2852057",
-   "desc": "شہری اسکوٹی پر ٹریفک میں پھنس جائیں تو سفری اخراجات میں اضافہ ہو سکتا ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
   }
  ],
  "cricket": [
@@ -70,13 +70,6 @@
    "title": "بابر اعظم سال 2026 میں سب سے زیادہ ٹیسٹ رنز بنانیوالے پاکستانی کھلاڑی بن گئے",
    "link": "https://www.express.pk/story/2852035/babar-azam-has-become-the-pakistani-player-with-the-most-test-runs-in-the-year-2026-2852035",
    "desc": "فاسٹ بولر محمد عباس نے سب سے زیادہ 39 وکٹیں حاصل کیں جبکہ صاحبزادہ فرحان نمبر 1 ٹی ٹونٹی بیٹر بنے",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  },
-  {
-   "title": "2026 میں ٹی ٹوئنٹی کے سب سے کامیاب وکٹ ٹیکر، شاداب خان دنیا بھر میں پہلے نمبر پر",
-   "link": "https://www.express.pk/story/2852006/shadab-khan-is-the-most-successful-t20-wicket-taker-in-the-world-in-2026-2852006",
-   "desc": "پاکستان ہی کے سفیان مقیم 45 میچز میں 71 وکٹوں کے ساتھ فہرست میں چوتھے نمبر پر موجود ہیں",
    "source": "Express Urdu",
    "cat": "cricket"
   }
