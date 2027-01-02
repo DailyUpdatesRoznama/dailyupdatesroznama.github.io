@@ -1,77 +1,69 @@
 {
- "updated": "2027-01-02 09:46",
+ "updated": "2027-01-02 10:41",
  "pakistan": [
+  {
+   "title": "اردن کا ایران سے داغے گئے 7 بیلسٹک میزائل تباہ کرنے کا دعویٰ",
+   "link": "https://www.express.pk/story/2852235/jordan-says-it-intercepted-seven-iranian-ballistic-missiles-2852235",
+   "desc": "ترجمان نے شہریوں کو خبردار کیا کہ وہ میزائلوں کے گرنے والے ملبے اور دھاتی ٹکڑوں سے دور رہیں",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "پاکستانی معیشت میں بہتری، پہلی سہ ماہی میں جی ڈی پی نمو 3.84 فیصد ریکارڈ",
+   "link": "https://www.express.pk/story/2852234/pakistan-exports-rise-2852234",
+   "desc": "آئی ٹی، زراعت اور صنعتی شعبوں میں نمایاں ترقی، ٹیکسٹائل برآمدات بھی 6.35 فیصد بڑھ گئیں",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "آخری سانس تک وطن کا دفاع کریں گے، قالیباف کا دشمنوں کو دوٹوک پیغام",
+   "link": "https://www.express.pk/story/2852233/ghalibaf-vows-iran-will-defend-its-homeland-to-the-last-breath-2852233",
+   "desc": "قالیباف کے مطابق ایرانی قوم متحد اور پُرعزم ہے اور اپنے دشمنوں کو شکست دے گی",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "بنگلہ دیش میں بدامنی، بھارت کے کردار پر سابق امریکی سفارتکار کی تنقید",
+   "link": "https://www.express.pk/story/2852232/bangladesh-india-tensions-2852232",
+   "desc": "ڈھاکا میں تعینات سابق امریکی سفارتکار جون ڈینیلووچ کا مودی حکومت کو عالمی سطح پر جواب دہ بنانے کا مطالبہ",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "چین کی مارکیٹ میں پاکستانی سی فوڈ کی بڑھتی طلب، برآمدات میں نمایاں اضافہ",
+   "link": "https://www.express.pk/story/2852231/pakistan-se-food-export-to-china-rise-2852231",
+   "desc": "چین کو پاکستان کی سی فوڈ برآمدات گزشتہ سال کے 199.48 ملین ڈالر کے مقابلے میں بڑھ کر 241.19 ملین ڈالر تک پہنچ گئیں",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "برازیل کے معروف فٹبالر ٹریننگ کے دوران ہیڈ انجری کے باعث انتقال کر گئے",
+   "link": "https://www.express.pk/story/2852230/brazilian-striker-sales-24-dies-after-suffering-head-injury-in-training-2852230",
+   "desc": "وہ برازیلی کلب واسکو ڈی گاما، باہیا اور پرتگالی کلب پاکوس ڈی فریرا کی نمائندگی کر چکے تھے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "بلوچستان میں سیکورٹی فورسز کی کارروائیاں جاری، فتنہ الہندوستان کے 3 دہشتگرد ہلاک",
+   "link": "https://www.express.pk/story/2852229/three-fitna-tul-hindustan-terrorists-killed-in-balochistan-2852229",
+   "desc": "دہشتگردوں سے بھاری مقدارمیں اسلحہ وگولہ بارود بھی برآمد کرلیا گیا",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "ایرانی سپریم لیڈر اور پاسدارانِ انقلاب نے معاہدے تک پہنچنے کی متعدد کوششیں ناکام بنا دیں، ٹرمپ",
+   "link": "https://www.express.pk/story/2852228/trump-warns-iran-of-retaliation-against-energy-and-economic-infrastructure-2852228",
+   "desc": "ایران کی جانب سے کئی دہائیوں سے مبینہ قتل، دہشت گردی اور بلیک میلنگ کا سلسلہ جاری ہے، امریکی صدر",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "امریکا نے ایرانی جزیرے پر ’مدر آف آل بمز‘ گرا دیا، سینٹ کام کی تصدیق",
    "link": "https://www.express.pk/story/2852227/us-confirms-dropping-mother-of-all-bombs-on-iranian-island-2852227",
    "desc": "سینٹ کام کے مطابق یہ حملہ امریکا اور ایران کے درمیان دوبارہ شروع ہونے والی کشیدگی کے پہلے گھنٹے میں کیا گیا",
    "source": "Express Urdu",
    "cat": "pakistan"
-  },
-  {
-   "title": "سعودی عرب کا ایران کے پانچ بیلسٹک میزائل تباہ کرنے کا دعویٰ، جوابی کارروائی کی دھمکی",
-   "link": "https://www.express.pk/story/2852226/saudi-arabia-says-five-iranian-ballistic-missiles-targeting-al-kharj-destroyed-2852226",
-   "desc": "ترکی المالکی کے مطابق سعودی عرب نے مناسب وقت اور مناسب مقام پر جواب دینے کا حق بھی محفوظ رکھا ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ایران کے سعودی عرب، کویت اور اسرائیل پر میزائل حملے، یو اے ای میں ہنگامی الرٹس جاری",
-   "link": "https://www.express.pk/story/2852224/iran-launches-missile-attacks-on-saudi-arabia-kuwait-and-israel-2852224",
-   "desc": "سعودی وزارت دفاع کے مطابق دفاعی نظام نے الخرج کو نشانہ بنانے والے ایران کے پانچ بیلسٹک میزائلوں کو روک کر تباہ کردیا",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ایرانی سپریم لیڈر کے سینئر مشیر اور سابق جوہری مذاکرات کار سعید جلیلی اہلِخانہ سمیت شہید",
-   "link": "https://www.express.pk/story/2852223/saeed-jalili-senior-advisor-to-the-iranian-supreme-leader-and-former-nuclear-negotiator-was-martyred-along-with-his-family-2852223",
-   "desc": "ایران نے امریکی واسرائیلی حملوں کا جواب دینا شروع کر دیا ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ایران پر تازہ حملوں میں’مدر آف آل بمز‘ استعمال کیا گیا",
-   "link": "https://www.express.pk/story/2852222/the-mother-of-all-bombs-was-used-in-recent-attacks-on-iran-2852222",
-   "desc": "اسرائیلی میڈیا کے مطابق امریکا نے تقریباً ایک دہائی بعد پہلی بار یہ بم استعمال کیا ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "رات کو آسمان پر ستاروں کے بجائے اب مصنوعی سیّاروں کا راج",
-   "link": "https://www.express.pk/story/2852221/instead-of-stars-the-night-sky-is-now-dominated-by-artificial-planets-2852221",
-   "desc": "پوری رات کراچی یا لاہور جیسے شہروں کے آسمان سے 13 ہزار ایسے سیّارے گزرتے ہیں",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ڈیموکریٹ ارکان کا ایران جنگ کے معاملے پر ٹرمپ کے مواخذے کی قرارداد 3 جنوری کو پیش کرنے کا اعلان",
-   "link": "https://www.express.pk/story/2852220/1-2852220",
-   "desc": "کانگریس کا کنٹرول سنبھالنے کے بعد جنگ ختم کرنے کے لیے فوری قانون سازی کریں گے، ڈیموکریٹ ارکان",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ایران میں فوجی کارروائی طویل ہوسکتی ہے، آنے والا وقت مشکل ہوگا؛ اسرائیلی وزیراعظم",
-   "link": "https://www.express.pk/story/2852219/military-action-in-iran-could-be-prolonged-the-coming-days-will-be-difficult-says-israeli-prime-minister-2852219",
-   "desc": "اپنے بیان میں اسرائیلی وزیراعظم نے کہا کہ حملوں کے حوالے سے امریکی صدر ٹرمپ سے کئی مرتبہ گفتگو کی ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "جنگ آپ نے شروع کی اختتام کا فیصلہ ہم کریں گے، ایران کی امریکا، اسرائیل کو بڑی دھمکی",
-   "link": "https://www.express.pk/story/2852217/you-started-the-war-we-will-decide-how-it-endsiran-issues-a-major-threat-to-the-us-and-israel-2852217",
-   "desc": "ابراہیم عزیزی نے کہا کہ امریکا اور اسرائیل نے یہ آگ بھڑکائی ہے جس کے شعلے کسی سرحد کے پابند نہیں ہوں گے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
   }
  ],
- "cricket": [
-  {
-   "title": "سری لنکا کرکٹ کو دھچکا، اہم شخصیت نے استفعیٰ دے دیا",
-   "link": "https://www.express.pk/story/2852174/bringing-down-the-curtain-2852174",
-   "desc": "استعفٰی کے ساتھ ہی سری لنکا کرکٹ کی انتظامیہ میں ان کا تقریباً 14 سالہ دور اختتام پذیر ہوگیا",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  }
- ]
+ "cricket": []
 }
