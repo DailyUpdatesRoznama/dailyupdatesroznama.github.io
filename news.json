@@ -1,6 +1,20 @@
 {
- "updated": "2027-01-02 20:34",
+ "updated": "2027-01-02 21:36",
  "pakistan": [
+  {
+   "title": "رواں سال پاکستان میں دو چاند اور ایک سورج گرہن نظر آئے گا",
+   "link": "https://www.express.pk/story/2852328/pakistan-will-witness-two-lunar-eclipses-and-one-solar-eclipse-this-year-2852328",
+   "desc": "محکمہ موسمیات کے مطابق سال کا پہلا سورج گرہن 6 فروری 2027 کو حلقہ نما سورج گرہن ہوگا",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
+   "title": "امریکا نے ایران پر حملے کی ویڈیو جاری کردی؛ ٹام ہاک میزائل داغنے کے مناظر بھی وائرل",
+   "link": "https://www.express.pk/story/2852327/us-releases-video-fresh-strikes-iran-epic-fury-2852327",
+   "desc": "سال نو کے آغاز پر امریکا اسرائیل نے ایران پر نئے مشترکہ حملے کیے جن میں نئے سپریم کمانڈر کی شکادت کا دعویٰ بھی کیا",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
   {
    "title": "ماضی میں 13 ایف آئی آرز کا سامنا، پنجاب میں پتلے بھی جلائے گئے، فرح خان کا انکشاف",
    "link": "https://www.express.pk/story/2852324/faced-13-firs-in-the-past-effigy-was-also-burned-in-punjab-farah-khan-reveals-2852324",
@@ -23,6 +37,13 @@
    "cat": "pakistan"
   },
   {
+   "title": "ایران پر تازہ حملے گزشتہ کارروائی سے کہیں زیادہ شدید تھے؛ ٹرمپ کا بڑا دعویٰ",
+   "link": "https://www.express.pk/story/2852319/trump-says-latest-iran-strikes-dwarfed-epic-fury-2852319",
+   "desc": "سال نو پر امریکا اور اسرائیل نے ایران پر مشترکہ حملہ کیا ہے جس میں نئے سپریم لیڈر کی شہادت کا دعویٰ بھی کیا ہے",
+   "source": "Express Urdu",
+   "cat": "pakistan"
+  },
+  {
    "title": "سندھ گیمز اختتام پذیر: کراچی 123 گولڈ میڈلز کیساتھ مسلسل 19ویں مرتبہ چیمپین بن گیا",
    "link": "https://www.express.pk/story/2852318/sindh-games-conclude-karachi-becomes-champion-for-the-19th-consecutive-time-with-123-gold-medals-2852318",
    "desc": "گیمز کے 47 کھیلوں میں 5 ہزار سے زائد مرد و خواتین کھلاڑیوں نے شرکت کی",
@@ -40,27 +61,6 @@
    "title": "سابق عالمی نمبر ایک کھلاڑی مدتوں بعد پھر منظر عام پر آگئیں",
    "link": "https://www.express.pk/story/2852315/former-world-no1-2852315",
    "desc": "انہوں نے اپنی پوسٹ کے کیپشن میں لکھا ’2026 کی سب سے بڑی نعمت‘",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ایران کے عرب ممالک میں امریکی سفارت خانوں پر تابڑ توڑ حملے",
-   "link": "https://www.express.pk/story/2852314/five-us-embassies-targeted-middle-east-iran-retaliation-2852314",
-   "desc": "سال نو پر امریکا اور اسرائیل نے ایران میں مشترکہ حملوں میں سپریم لیڈر مجتبیٰ خامنہ ای کی شہادت کا دعویٰ کیا ہے",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "سنجو سیمسن کا بچپن کے کوچ کو مہنگی لگژری گاڑی کا تحفہ",
-   "link": "https://www.express.pk/story/2852312/sanju-samson-gifts-expensive-luxury-car-to-childhood-coach-2852312",
-   "desc": "بھارتی کرکٹر نے بچپن کے کوچ بیجو جارج کو 26 لاکھ بھارتی روپے مالیت کی نئی ٹاٹا سیرا الیکٹرک ایس یو وی تحفے میں دی",
-   "source": "Express Urdu",
-   "cat": "pakistan"
-  },
-  {
-   "title": "ایران نے سعودی عرب کے کئی مقامات پر میزائل برسا دیئے؛ 12 افراد جاں بحق، 13 زخمی",
-   "link": "https://www.express.pk/story/2852311/iranian-missile-debris-kills-12-in-saudi-arabia-2852311",
-   "desc": "سعودی عرب کا ایران کو بھرپور جواب دینے کے عزم کا اظہار",
    "source": "Express Urdu",
    "cat": "pakistan"
   }
@@ -91,13 +91,6 @@
    "title": "پاکستانی نژاد 12 سالہ کرکٹر نے 24 گھنٹوں سے بھی کم وقت میں مسلسل تین سنچریز بنادیں",
    "link": "https://www.express.pk/story/2852282/uae-based-pakistani-youngster-smashes-three-centuries-in-24-hours-2852282",
    "desc": "الیان 2013 میں پانچ ماہ کی عمر میں اہل خانہ کے ہمراہ یو اے ای منتقل ہوئے تھے",
-   "source": "Express Urdu",
-   "cat": "cricket"
-  },
-  {
-   "title": "کیا بھارتی کرکٹرز نے آئی پی ایل پر تنقید کرتے ہوئے پی ایس ایل کی تعریف کی؟ حقیقت جانیے",
-   "link": "https://www.express.pk/story/2852269/did-indian-cricketers-praise-psl-while-criticizing-ipl-know-the-truth-2852269",
-   "desc": "ایک ویڈیو میں عرفان پٹھان کو مبینہ طور پر آئی پی ایل کو کرکٹ کے بجائے کاروبار اور جوئے کا مرکز قرار دیتے دکھایا گیا",
    "source": "Express Urdu",
    "cat": "cricket"
   }
